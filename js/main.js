@@ -58,6 +58,7 @@ function pintarCabecera() {
     CONFIG.vende.activo ? html`<a class="nav-a nav-sell" href="#/vende" data-nav="vende">Vende con nosotros</a>` : '',
   ];
   const barra = html`<div class="topbar"><div class="container">
+      <a class="topbar-hub" href="/">${raw(icon('arrow-right', 'flip'))} Todas las secciones</a>
       <span>${raw(icon('zap'))} ${CONFIG.marca.atencion} por WhatsApp</span>
       <span>${raw(icon('truck'))} Envío gratis desde ${money(CONFIG.envio.gratisDesde)}</span>
       <span>${raw(icon('map-pin'))} Local en ${CONFIG.legal.ciudad}</span>
@@ -189,7 +190,7 @@ function pintarPie() {
     <div class="f-pay">${raw(icon('shield-check'))}<div><b>Pago oficial:</b> únicamente a nombre de <b>${CONFIG.pago.titular}</b>. Si alguien te pide pagar a otro nombre o cuenta, no lo hagas y escríbenos a nuestro WhatsApp oficial o a ${CONFIG.pago.correo}.</div></div>
     <div class="f-bottom">
       <span>© 2026 ${CONFIG.marca.nombre}. Todos los derechos reservados.</span>
-      <span class="credit">Diseñado por <a href="${CONFIG.creditos.tiktok}" target="_blank" rel="noopener" aria-label="${CONFIG.creditos.nombre} en TikTok">${CONFIG.creditos.nombre} ${raw(brand('tiktok'))}</a></span>
+      <span class="credit">Diseñado por <a href="${CONFIG.creditos.tiktok}" target="_blank" rel="noopener" aria-label="TikTok del diseñador">${raw(brand('tiktok'))}</a></span>
     </div></div>`.toString();
 }
 
@@ -262,6 +263,8 @@ function marcarNav(hash) {
 let primera = true;
 async function navegar() {
   let hash = location.hash || '#/';
+  // Las rosas ahora tienen su propia página
+  if (/^#\/rosas(\/|$)/.test(hash)) { location.replace('/rosas/'); return; }
   const canon = canonico(hash);
   if (canon !== hash) { history.replaceState(null, '', canon); hash = canon; }
   let r;
@@ -364,7 +367,7 @@ function esqueleto() {
 async function iniciar() {
   root.classList.add('js');
   // Si entraron por una página estática (/p/... o /c/...), pasamos a la tienda sin recargar.
-  if (window.__BH_RUTA && !location.hash) history.replaceState(null, '', '/' + window.__BH_RUTA);
+  if (window.__BH_RUTA && !location.hash) history.replaceState(null, '', '/tienda.html' + window.__BH_RUTA);
   // El catálogo y los ajustes se piden a la vez (antes uno esperaba al otro).
   let falloCatalogo = false;
   const pCatalogo = cargar().catch((err) => { console.error(err); falloCatalogo = true; return null; });

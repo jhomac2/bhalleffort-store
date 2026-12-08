@@ -25,6 +25,7 @@
 <link rel="preload" href="/fonts/bricolage-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/fonts/jakarta-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/css/styles.css">
+<link rel="stylesheet" href="/css/tienda-tema.css">
 <link rel="modulepreload" href="/js/main.js">
 <link rel="modulepreload" href="/js/config.js">
 <link rel="modulepreload" href="/js/schema.js">
@@ -42,7 +43,7 @@ document.documentElement.classList.add('js');
 window.__bh = { productos: fetch('/productos.json', { cache: 'no-cache' }), ajustes: fetch('/ajustes.json', { cache: 'no-cache' }) };
 window.__bh.productos.catch(function () {}); window.__bh.ajustes.catch(function () {});
 // En el inicio, la imagen principal se pide desde el principio
-if (location.pathname === '/' && (!location.hash || location.hash === '#/')) document.head.insertAdjacentHTML('beforeend', '<link rel="preload" as="image" href="/img/banners/inicio.webp" fetchpriority="high">');
+if ((location.pathname === '/tienda.html' || location.pathname === '/tienda') && (!location.hash || location.hash === '#/')) document.head.insertAdjacentHTML('beforeend', '<link rel="preload" as="image" href="/img/banners/inicio.webp" fetchpriority="high">');
 </script>
 
 <meta property="product:price:amount" content="25.00">
@@ -55,7 +56,7 @@ if (location.pathname === '/' && (!location.hash || location.hash === '#/')) doc
 <a class="skip" href="#main" data-skip>Saltar al contenido</a>
 <header class="hdr" id="hdr"></header>
 <div class="msearch" id="msearch" role="search" data-open="false"></div>
-<main id="main" tabindex="-1"><div class="container seo-page"><nav class="seo-top" aria-label="Principal"><a href="/"><b>BHALLEFFORT</b></a> <a href="/c/ropa/">Ropa</a> <a href="/c/recargas/">Recargas</a> <a href="/c/streaming/">Streaming</a> <a href="/c/rosas/">Rosas</a> <a href="/c/estudiantil/">Estudiantil</a></nav><nav class="crumbs seo-crumbs" aria-label="Ruta"><a href="/">Inicio</a> › <a href="/c/ropa/">Ropa</a> › <a href="/c/ropa/varios/">Varios</a> › <span>Mochila caqui</span></nav>
+<main id="main" tabindex="-1"><div class="container seo-page"><nav class="seo-top" aria-label="Principal"><a href="/"><b>BHALLEFFORT</b></a> <a href="/c/ropa/">Ropa</a> <a href="/c/recargas/">Recargas</a> <a href="/c/streaming/">Streaming</a> <a href="/c/estudiantil/">Estudiantil</a> <a href="/rosas/">Rosse Cab's</a> <a href="/maestro-luis/">Maestro Luis</a></nav><nav class="crumbs seo-crumbs" aria-label="Ruta"><a href="/">Inicio</a> › <a href="/c/ropa/">Ropa</a> › <a href="/c/ropa/varios/">Varios</a> › <span>Mochila caqui</span></nav>
 <article class="seo-prod">
 <img class="seo-img" src="/img/productos/mochila-caqui.webp" alt="Mochila caqui" fetchpriority="high" decoding="async">
 <div><p class="seo-eyebrow">Varios</p><h1>Mochila caqui</h1>
@@ -63,7 +64,7 @@ if (location.pathname === '/' && (!location.hash || location.hash === '#/')) doc
 <p>Mochila táctica de 45 litros; Color verde-negro y caqui</p>
 
 <p class="seo-note">Envío $3.50; gratis desde $50.00 de compra en ropa.</p>
-<p class="seo-cta"><a class="btn btn-primary btn-lg" href="/#/p/V020">Elegir y agregar al carrito</a> <a class="btn btn-wa btn-lg" href="https://wa.me/593963923399?text=Hola%2C%20tengo%20una%20consulta%20sobre%3A%20Mochila%20caqui" rel="noopener">Consultar por WhatsApp</a></p>
+<p class="seo-cta"><a class="btn btn-primary btn-lg" href="/tienda.html#/p/V020">Elegir y agregar al carrito</a> <a class="btn btn-wa btn-lg" href="https://wa.me/593963923399?text=Hola%2C%20tengo%20una%20consulta%20sobre%3A%20Mochila%20caqui" rel="noopener">Consultar por WhatsApp</a></p>
 </div></article>
 <section><h2>Más en Varios</h2><ul class="seo-grid"><li><a href="/p/deportivos-puma-dos-disenos-c007/"><img src="/img/productos/deportivos-pume.webp" alt="Deportivos Puma (dos diseños)" loading="lazy" decoding="async"><span>Deportivos Puma (dos diseños)</span><b>$18.00</b></a></li><li><a href="/p/deportivo-y-casual-c008/"><img src="/img/productos/deportivo-y-casual.webp" alt="Deportivo y casual" loading="lazy" decoding="async"><span>Deportivo y casual</span><b>$18.00</b></a></li><li><a href="/p/urbanos-levis-c009/"><img src="/img/productos/urbanos-levis.webp" alt="Urbanos Levis" loading="lazy" decoding="async"><span>Urbanos Levis</span><b>$18.00</b></a></li><li><a href="/p/tacos-botines-c010/"><img src="/img/productos/tacos-botines.webp" alt="Tacos botines" loading="lazy" decoding="async"><span>Tacos botines</span><b>$18.00</b></a></li><li><a href="/p/deportivos-altos-c011/"><img src="/img/productos/deportivos-altos.webp" alt="Deportivos altos" loading="lazy" decoding="async"><span>Deportivos altos</span><b>$18.00</b></a></li><li><a href="/p/deportivos-running-c012/"><img src="/img/productos/deportivos-running.webp" alt="Deportivos running" loading="lazy" decoding="async"><span>Deportivos running</span><b>$18.00</b></a></li><li><a href="/p/deportivos-de-ninos-c013/"><img src="/img/productos/deportivos-de-ninos.webp" alt="Deportivos de niños" loading="lazy" decoding="async"><span>Deportivos de niños</span><b>$18.00</b></a></li><li><a href="/p/urbanos-de-ninos-c014/"><img src="/img/productos/urbanos-de-ninos.webp" alt="Urbanos de niños" loading="lazy" decoding="async"><span>Urbanos de niños</span><b>$18.00</b></a></li></ul></section>
 </div></main>

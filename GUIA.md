@@ -4,6 +4,44 @@ Esta guía explica cómo manejar la tienda sin saber programar. Casi todo se hac
 
 Hay una versión en PDF con imágenes y tablas (`Guia-BHALLEFFORT.pdf`).
 
+## 0. Las tres secciones (NUEVO)
+
+Ahora `bhalleffort.com` abre en una **entrada con 3 puertas**. Cada una es una página distinta con su propio diseño y colores, pero todas usan **el mismo WhatsApp**.
+
+| Puerta | Dirección | Qué es |
+|---|---|---|
+| Inicio | `bhalleffort.com/` | Las 3 puertas |
+| **Math Store** | `bhalleffort.com/tienda.html` | La tienda de siempre: ropa, recargas, streaming y estudiantil. Sus productos se siguen manejando desde el panel `/admin/` |
+| **Rosse Cab's** | `bhalleffort.com/rosas/` | Rosas nacionales y de exportación |
+| **Maestro Luis** | `bhalleffort.com/maestro-luis/` | Constructor: planos, puentes, alcantarillas, jardinería |
+
+Los enlaces viejos (por ejemplo `bhalleffort.com/#/ropa`) siguen funcionando: te llevan solos a la tienda.
+
+### ¿Dónde cambio cada cosa?
+
+| Quiero… | Archivo |
+|---|---|
+| Cambiar el **WhatsApp** o los **TikTok** de las 3 secciones | `js/sec-config.js` (arriba del todo) |
+| Poner el TikTok de **Maestro Luis** cuando lo tenga | `js/sec-config.js` → `maestro: ''` (pega el enlace entre las comillas) |
+| Cambiar el **precio** de las rosas, o agregar/quitar una variedad | `js/rosas.js` (arriba: `PRECIO_NACIONAL` y `VARIEDADES`) |
+| Cambiar textos de Rosse Cab's | `rosas/index.html` |
+| Cambiar textos o servicios de Maestro Luis | `maestro-luis/index.html` |
+| Cambiar colores de cada sección | `css/rosas.css`, `css/maestro.css`, `css/hub.css` (las primeras líneas de cada uno) |
+| Cambiar el fondo de la tienda Math Store | `css/tienda-tema.css` |
+
+### Subir fotos de las obras de Maestro Luis (sin tocar código)
+
+1. Pon las fotos con estos nombres **exactos**: `obra-1.jpg`, `obra-2.jpg`, `obra-3.jpg`… (en orden, sin saltarte números; también sirve `.jpeg`, `.png` o `.webp`).
+2. En GitHub entra a la carpeta **`img/maestro/`** del repositorio → **Add file → Upload files** → arrastra las fotos → **Commit changes**.
+3. En 1 o 2 minutos aparecen solas en `bhalleffort.com/maestro-luis/` y reemplazan los espacios de ejemplo.
+4. Consejo: antes de subirlas, redúcelas a unos 1400 píxeles de ancho para que la página cargue rápido.
+
+### Subir más fotos de rosas
+
+Igual que arriba, pero en la carpeta **`img/rosas/`** y con los nombres `extra-1.jpg`, `extra-2.jpg`… Aparecen al inicio de la galería "Así trabajamos".
+
+---
+
 ## ¿Dónde cambio cada cosa?
 
 | Quiero… | Dónde |

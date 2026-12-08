@@ -26,6 +26,7 @@
 <link rel="preload" href="/fonts/bricolage-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/fonts/jakarta-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/css/styles.css">
+<link rel="stylesheet" href="/css/tienda-tema.css">
 <link rel="modulepreload" href="/js/main.js">
 <link rel="modulepreload" href="/js/config.js">
 <link rel="modulepreload" href="/js/schema.js">
@@ -43,7 +44,7 @@ document.documentElement.classList.add('js');
 window.__bh = { productos: fetch('/productos.json', { cache: 'no-cache' }), ajustes: fetch('/ajustes.json', { cache: 'no-cache' }) };
 window.__bh.productos.catch(function () {}); window.__bh.ajustes.catch(function () {});
 // En el inicio, la imagen principal se pide desde el principio
-if (location.pathname === '/' && (!location.hash || location.hash === '#/')) document.head.insertAdjacentHTML('beforeend', '<link rel="preload" as="image" href="/img/banners/inicio.webp" fetchpriority="high">');
+if ((location.pathname === '/tienda.html' || location.pathname === '/tienda') && (!location.hash || location.hash === '#/')) document.head.insertAdjacentHTML('beforeend', '<link rel="preload" as="image" href="/img/banners/inicio.webp" fetchpriority="high">');
 </script>
 
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"CollectionPage","name":"Streaming: IA","description":"Streaming: IA en BHALLEFFORT, Tabacundo (Ecuador). Cuentas de streaming, inteligencia artificial y programas. Te los entregamos por WhatsApp después de confi…","url":"https://bhalleffort.com/c/streaming/ia/","mainEntity":{"@type":"ItemList","itemListElement":[{"@type":"ListItem","position":1,"url":"https://bhalleffort.com/p/canva-premium-p063/","name":"Canva Premium"},{"@type":"ListItem","position":2,"url":"https://bhalleffort.com/p/perplexity-pro-p065/","name":"Perplexity Pro"},{"@type":"ListItem","position":3,"url":"https://bhalleffort.com/p/super-grok-p066/","name":"Super Grok"},{"@type":"ListItem","position":4,"url":"https://bhalleffort.com/p/combo-gpt-gemini-pro-p069/","name":"Combo GPT+ Gemini Pro"},{"@type":"ListItem","position":5,"url":"https://bhalleffort.com/p/chatgpt-plus-p077/","name":"ChatGPT Plus"},{"@type":"ListItem","position":6,"url":"https://bhalleffort.com/p/gemini-pro-2tb-p079/","name":"Gemini Pro 2TB"}]}}</script>
@@ -54,11 +55,11 @@ if (location.pathname === '/' && (!location.hash || location.hash === '#/')) doc
 <a class="skip" href="#main" data-skip>Saltar al contenido</a>
 <header class="hdr" id="hdr"></header>
 <div class="msearch" id="msearch" role="search" data-open="false"></div>
-<main id="main" tabindex="-1"><div class="container seo-page"><nav class="seo-top" aria-label="Principal"><a href="/"><b>BHALLEFFORT</b></a> <a href="/c/ropa/">Ropa</a> <a href="/c/recargas/">Recargas</a> <a href="/c/streaming/">Streaming</a> <a href="/c/rosas/">Rosas</a> <a href="/c/estudiantil/">Estudiantil</a></nav><nav class="crumbs seo-crumbs" aria-label="Ruta"><a href="/">Inicio</a> › <a href="/c/streaming/">Streaming</a> › <span>IA</span></nav>
+<main id="main" tabindex="-1"><div class="container seo-page"><nav class="seo-top" aria-label="Principal"><a href="/"><b>BHALLEFFORT</b></a> <a href="/c/ropa/">Ropa</a> <a href="/c/recargas/">Recargas</a> <a href="/c/streaming/">Streaming</a> <a href="/c/estudiantil/">Estudiantil</a> <a href="/rosas/">Rosse Cab's</a> <a href="/maestro-luis/">Maestro Luis</a></nav><nav class="crumbs seo-crumbs" aria-label="Ruta"><a href="/">Inicio</a> › <a href="/c/streaming/">Streaming</a> › <span>IA</span></nav>
 <h1>Streaming: IA</h1><p class="seo-lead">Cuentas de streaming, inteligencia artificial y programas. Te los entregamos por WhatsApp después de confirmar tu pago.</p>
 
 <ul class="seo-grid"><li><a href="/p/canva-premium-p063/"><img src="/img/productos/canva-premium.webp" alt="Canva Premium" loading="lazy" decoding="async"><span>Canva Premium</span><b>$4.00</b></a></li><li><a href="/p/perplexity-pro-p065/"><img src="/img/productos/perplexity-pro.webp" alt="Perplexity Pro" loading="lazy" decoding="async"><span>Perplexity Pro</span><b>$6.00</b></a></li><li><a href="/p/super-grok-p066/"><img src="/img/productos/super-grook.webp" alt="Super Grok" loading="lazy" decoding="async"><span>Super Grok</span><b>$7.00</b></a></li><li><a href="/p/combo-gpt-gemini-pro-p069/"><img src="/img/productos/combo-gptmas-gemini-pro.webp" alt="Combo GPT+ Gemini Pro" loading="lazy" decoding="async"><span>Combo GPT+ Gemini Pro</span><b>$12.00</b></a></li><li><a href="/p/chatgpt-plus-p077/"><img src="/img/productos/chat-gpt-plus.webp" alt="ChatGPT Plus" loading="lazy" decoding="async"><span>ChatGPT Plus</span><b>$7.00</b></a></li><li><a href="/p/gemini-pro-2tb-p079/"><img src="/img/productos/gemini-pro-2tb.webp" alt="Gemini Pro 2TB" loading="lazy" decoding="async"><span>Gemini Pro 2TB</span><b>$10.00</b></a></li></ul>
-<p class="seo-cta"><a class="btn btn-primary btn-lg" href="/#/streaming/ia">Ver y comprar en la tienda</a> <a class="btn btn-wa btn-lg" href="https://wa.me/593963923399?text=Hola%2C%20quiero%20consultar%20sobre%20Streaming%3A%20IA" rel="noopener">Consultar por WhatsApp</a></p>
+<p class="seo-cta"><a class="btn btn-primary btn-lg" href="/tienda.html#/streaming/ia">Ver y comprar en la tienda</a> <a class="btn btn-wa btn-lg" href="https://wa.me/593963923399?text=Hola%2C%20quiero%20consultar%20sobre%20Streaming%3A%20IA" rel="noopener">Consultar por WhatsApp</a></p>
 </div></main>
 <footer class="footer" id="footer"></footer>
 <dialog id="menu-dlg" class="sheet" aria-label="Menú"></dialog>

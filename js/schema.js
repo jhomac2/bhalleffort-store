@@ -67,7 +67,7 @@ export const CATS = {
   },
 };
 
-export const CAT_ORDER = ['ropa', 'recargas', 'digital', 'rosas', 'clases'];
+export const CAT_ORDER = ['ropa', 'recargas', 'digital', 'clases'];
 
 // Las claves internas (digital, clases) no cambian para no tocar productos.json.
 // Lo que ve el cliente (nombre y dirección web) es el "slug" y el "nombre".

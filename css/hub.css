@@ -1,0 +1,94 @@
+/* ═══════════════════════════════════════════════════════════════════
+   INICIO · las 3 puertas (Math Store, Rosse Cab's, Maestro Luis)
+   ═══════════════════════════════════════════════════════════════════ */
+body.hub {
+  --ink: #fff7ff; --bg: #1c1250;
+  --hdr-bg: rgba(28, 18, 80, .55); --hdr-line: rgba(255, 255, 255, .1);
+  --chip: rgba(255, 255, 255, .12); --chip-2: rgba(255, 255, 255, .2); --chip-line: rgba(255, 255, 255, .22);
+  --btn: #fff; --btn-ink: #1c1250; --btn-glow: rgba(255, 255, 255, .5);
+  --ftr-bg: #140c3a; --ftr-ink: #fff7ff; --ftr-line: rgba(255, 255, 255, .14);
+  background:
+    radial-gradient(900px 600px at 8% 0%, #3d2a9a 0%, transparent 60%),
+    radial-gradient(800px 600px at 100% 30%, #7a1d68 0%, transparent 60%),
+    radial-gradient(900px 700px at 40% 110%, #0f4f86 0%, transparent 60%),
+    #1c1250;
+}
+/* Manchas de color que flotan despacio */
+.blobs { position: fixed; inset: 0; z-index: -1; overflow: hidden; pointer-events: none; }
+.blobs i { position: absolute; width: 46vmax; height: 46vmax; border-radius: 50%; filter: blur(70px); opacity: .5; animation: flota 22s var(--ease-io) infinite alternate; }
+.blobs i:nth-child(1) { background: #2f6bff; left: -14vmax; top: -10vmax; }
+.blobs i:nth-child(2) { background: #ff3d85; right: -16vmax; top: 22vh; animation-duration: 28s; animation-delay: -6s; }
+.blobs i:nth-child(3) { background: #ffb020; left: 22vw; bottom: -26vmax; opacity: .34; animation-duration: 25s; animation-delay: -12s; }
+@keyframes flota { to { transform: translate3d(7vmax, 5vmax, 0) scale(1.12); } }
+.dots { position: fixed; inset: 0; z-index: -1; pointer-events: none; opacity: .5; background-image: radial-gradient(rgba(255, 255, 255, .16) 1px, transparent 1.4px); background-size: 28px 28px; -webkit-mask-image: radial-gradient(ellipse at 50% 30%, #000, transparent 75%); mask-image: radial-gradient(ellipse at 50% 30%, #000, transparent 75%); }
+
+.hero { padding: clamp(40px, 8vw, 96px) 0 clamp(22px, 4vw, 44px); text-align: center; }
+.eyebrow { display: inline-flex; align-items: center; gap: 8px; padding: 8px 16px; border-radius: 999px; background: var(--chip); box-shadow: inset 0 0 0 1px var(--chip-line); font-weight: 700; font-size: .82rem; letter-spacing: .08em; text-transform: uppercase; }
+.eyebrow .i { color: #ffd166; }
+.hero h1 { margin-top: 22px; font-size: clamp(2.6rem, 1.2rem + 7vw, 6rem); font-weight: 800; }
+.hero h1 em { font-style: normal; background: linear-gradient(100deg, #6fa0ff 0%, #ff7eb0 48%, #ffc65a 100%); -webkit-background-clip: text; background-clip: text; color: transparent; }
+.hero p { margin: 20px auto 0; max-width: 46ch; font-size: clamp(1.05rem, 1rem + .5vw, 1.3rem); opacity: .86; }
+
+/* Las 3 tarjetas */
+.doors { display: grid; gap: clamp(16px, 2.4vw, 28px); grid-template-columns: repeat(3, 1fr); padding-bottom: clamp(48px, 7vw, 96px); perspective: 1400px; }
+@media (max-width: 920px) { .doors { grid-template-columns: 1fr; max-width: 560px; margin-inline: auto; } }
+.door { position: relative; min-height: clamp(460px, 44vw, 540px); border-radius: 30px; overflow: hidden; isolation: isolate; color: #fff; box-shadow: 0 40px 70px -30px rgba(0, 0, 0, .65), inset 0 0 0 1.5px rgba(255, 255, 255, .22); background: var(--g); }
+@media (max-width: 920px) { .door { min-height: 470px; } }
+.door::before { content: ''; position: absolute; inset: 0; z-index: 3; pointer-events: none; background: radial-gradient(420px circle at var(--mx, 50%) var(--my, 0%), rgba(255, 255, 255, .26), transparent 60%); opacity: 0; transition: opacity .3s var(--ease); }
+.door.live::before { opacity: 1; }
+.door .link { position: absolute; inset: 0; z-index: 6; border-radius: inherit; }
+.door .link:focus-visible { outline: 4px solid #fff; outline-offset: -6px; }
+.d-art { position: absolute; inset: 0 0 36% 0; z-index: 0; transform: translateZ(0); }
+.d-body { position: absolute; inset: auto 0 0 0; z-index: 4; padding: 60px clamp(20px, 2.4vw, 30px) clamp(20px, 2.4vw, 30px); display: grid; gap: 10px; background: linear-gradient(to top, var(--shade) 62%, transparent); transform: translateZ(50px); }
+.d-tag { justify-self: start; padding: 6px 12px; border-radius: 999px; background: rgba(255, 255, 255, .2); backdrop-filter: blur(8px); font-weight: 800; font-size: .76rem; letter-spacing: .07em; text-transform: uppercase; }
+.d-body h2 { font-size: clamp(2rem, 1.2rem + 2.4vw, 2.9rem); font-weight: 800; }
+.d-body p { font-size: 1rem; opacity: .92; max-width: 30ch; }
+.d-go { display: inline-flex; align-items: center; gap: 10px; margin-top: 6px; font-weight: 800; }
+.d-go b { display: inline-grid; place-items: center; width: 46px; height: 46px; border-radius: 50%; background: #fff; color: var(--c); transition: transform .22s var(--ease); }
+.door:active { transform: scale(.985); }
+@media (hover: hover) and (pointer: fine) { .door:hover .d-go b { transform: translateX(6px); } .door:hover .d-art > * { scale: 1.04; } }
+.d-art > * { transition: scale .6s var(--ease); }
+.d-soc { position: absolute; z-index: 7; top: 16px; right: 16px; display: inline-flex; align-items: center; gap: 8px; height: 40px; padding: 0 14px 0 12px; border-radius: 999px; background: rgba(0, 0, 0, .35); backdrop-filter: blur(8px); font-weight: 700; font-size: .82rem; transition: transform .16s var(--ease), background .2s var(--ease); transform: translateZ(60px); }
+.d-soc:active { transform: translateZ(60px) scale(.96); }
+@media (hover: hover) and (pointer: fine) { .d-soc:hover { background: rgba(0, 0, 0, .55); } }
+.d-soc .i { width: 16px; height: 16px; }
+
+/* — Math Store: tarjetas de producto que flotan — */
+.d-max { --g: linear-gradient(160deg, #3b6bff 0%, #2336c9 55%, #6b35d6 100%); --shade: rgba(15, 18, 90, .94); --c: #2336c9; }
+.d-max .glow { position: absolute; width: 90%; aspect-ratio: 1; right: -30%; top: -22%; border-radius: 50%; background: radial-gradient(circle, rgba(111, 220, 255, .65), transparent 65%); }
+.d-max .ph { position: absolute; width: 46%; aspect-ratio: 3/4; object-fit: cover; border-radius: 18px; box-shadow: 0 24px 40px -14px rgba(0, 0, 20, .6); border: 3px solid rgba(255, 255, 255, .9); }
+.d-max .ph.a { left: 8%; top: 9%; rotate: -8deg; animation: sube 7s var(--ease-io) infinite alternate; }
+.d-max .ph.b { right: 7%; top: 17%; rotate: 7deg; animation: sube 8s var(--ease-io) -3s infinite alternate; }
+.d-max .chip { position: absolute; display: grid; place-items: center; width: 54px; height: 54px; border-radius: 18px; background: rgba(255, 255, 255, .95); color: #2336c9; box-shadow: 0 14px 24px -8px rgba(0, 0, 40, .5); animation: sube 6s var(--ease-io) infinite alternate; }
+.d-max .chip .i { width: 26px; height: 26px; }
+.d-max .chip.c1 { left: 40%; top: 6%; animation-delay: -2s; } .d-max .chip.c2 { right: 36%; top: 40%; animation-delay: -4s; color: #7a2be0; } .d-max .chip.c3 { left: 11%; top: 44%; animation-delay: -1s; color: #0f9bb0; }
+@keyframes sube { to { translate: 0 -14px; } }
+
+/* — Rosse Cab's: foto de rosa y pétalos — */
+.d-ros { --g: linear-gradient(160deg, #e0306f 0%, #8e1450 60%, #4a0b2e 100%); --shade: rgba(60, 6, 36, .95); --c: #b3175a; }
+.d-ros .ph { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; mask-image: linear-gradient(#000 60%, transparent); -webkit-mask-image: linear-gradient(#000 60%, transparent); }
+.d-ros .pt { position: absolute; width: 22px; height: 22px; color: #ffb3cc; opacity: .85; animation: cae 9s linear infinite; }
+.d-ros .pt .i { width: 100%; height: 100%; fill: currentColor; stroke: none; }
+@keyframes cae { from { transform: translate3d(0, -40px, 0) rotate(0); } to { transform: translate3d(40px, 300px, 0) rotate(300deg); } }
+
+/* — Maestro Luis: plano que se dibuja solo — */
+.d-mae { --g: linear-gradient(160deg, #34495e 0%, #1f2f3f 60%, #151f2b 100%); --shade: rgba(14, 20, 29, .96); --c: #c98200; }
+.d-mae .grid { position: absolute; inset: 0; background-image: linear-gradient(rgba(255, 190, 40, .16) 1px, transparent 1px), linear-gradient(90deg, rgba(255, 190, 40, .16) 1px, transparent 1px); background-size: 28px 28px; -webkit-mask-image: linear-gradient(#000 55%, transparent); mask-image: linear-gradient(#000 55%, transparent); }
+.d-mae svg.plano { position: absolute; left: 6%; right: 6%; top: 12%; width: 88%; height: auto; color: #ffbe28; }
+.d-mae svg.plano path, .d-mae svg.plano line, .d-mae svg.plano circle { fill: none; stroke: currentColor; stroke-width: 2.4; stroke-linecap: round; stroke-dasharray: 600; stroke-dashoffset: 600; animation: dibuja 3.4s var(--ease-io) .5s forwards, parpadea 6s ease-in-out 4s infinite; }
+.d-mae svg.plano .fino { stroke-width: 1.2; opacity: .6; }
+.d-mae svg.plano text { fill: currentColor; font: 700 11px var(--font-b); letter-spacing: .1em; opacity: .75; }
+@keyframes dibuja { to { stroke-dashoffset: 0; } }
+@keyframes parpadea { 50% { opacity: .55; } }
+
+/* Entrada escalonada */
+.js .door { opacity: 0; transform: translateY(40px) scale(.96); animation: entra .8s var(--ease) forwards; }
+.js .door:nth-child(1) { animation-delay: .15s; } .js .door:nth-child(2) { animation-delay: .27s; } .js .door:nth-child(3) { animation-delay: .39s; }
+@keyframes entra { to { opacity: 1; transform: none; } }
+/* con la inclinación activa, la animación de entrada se suelta al terminar */
+.js .door[data-tilt] { transition: transform .45s var(--ease), opacity .3s; }
+
+.helpbar { padding: 0 0 clamp(36px, 5vw, 64px); text-align: center; }
+.helpbar .box { display: inline-flex; flex-wrap: wrap; gap: 14px 22px; align-items: center; justify-content: center; padding: 16px 22px; border-radius: 22px; background: var(--chip); box-shadow: inset 0 0 0 1px var(--chip-line); }
+.helpbar span { opacity: .85; }
+.sf-top h2 { color: #fff; }

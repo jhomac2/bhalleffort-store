@@ -1,0 +1,34 @@
+/* ═══════════════════════════════════════════════════════════════════
+   MAX STORE · tema de la tienda
+   Mismo diseño de siempre, con un fondo menos blanco: azul cielo suave,
+   barra superior con degradado y detalles de color. Para volver al
+   blanco de antes, borra este archivo (y la línea que lo llama en tienda.html).
+   ═══════════════════════════════════════════════════════════════════ */
+:root {
+  --bg: #e8eeff;
+  --bg-2: #dbe4ff;
+  --bg-3: #cbd8fb;
+  --panel-2: #f1f5ff;
+  --ghost: #dfe8fd;
+  --glass: #e1e9fd;
+  --glass-2: #d2dffb;
+  --line: #c8d5f2;
+  --line-2: #b4c4e8;
+  --brand-soft: #d9e6ff;
+}
+body {
+  background:
+    radial-gradient(1100px 520px at 12% -6%, rgba(86, 124, 255, .30), transparent 60%),
+    radial-gradient(900px 520px at 100% 8%, rgba(167, 112, 255, .22), transparent 60%),
+    radial-gradient(900px 600px at 50% 110%, rgba(34, 211, 238, .18), transparent 60%),
+    var(--bg);
+  background-attachment: fixed;
+}
+.topbar { background: linear-gradient(90deg, #0b2a6b, #2b3fb8 55%, #6a3fd0) !important; }
+.topbar .container { white-space: nowrap; }
+.topbar .topbar-hub { font-weight: 800; padding: 3px 12px 3px 8px; border-radius: 999px; background: rgba(255,255,255,.16); transition: background .18s cubic-bezier(.23,1,.32,1), transform .16s cubic-bezier(.23,1,.32,1); }
+.topbar .topbar-hub .flip { transform: scaleX(-1); }
+.topbar .topbar-hub:active { transform: scale(.97); }
+@media (hover: hover) and (pointer: fine) { .topbar .topbar-hub:hover { background: rgba(255,255,255,.28); } }
+.hdr { background: rgba(240, 245, 255, .86) !important; backdrop-filter: saturate(1.4) blur(14px); -webkit-backdrop-filter: saturate(1.4) blur(14px); }
+.footer { background: linear-gradient(180deg, #0b2a6b, #07194a) !important; }

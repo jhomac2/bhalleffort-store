@@ -25,6 +25,7 @@
 <link rel="preload" href="/fonts/bricolage-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/fonts/jakarta-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/css/styles.css">
+<link rel="stylesheet" href="/css/tienda-tema.css">
 <link rel="modulepreload" href="/js/main.js">
 <link rel="modulepreload" href="/js/config.js">
 <link rel="modulepreload" href="/js/schema.js">
@@ -42,7 +43,7 @@ document.documentElement.classList.add('js');
 window.__bh = { productos: fetch('/productos.json', { cache: 'no-cache' }), ajustes: fetch('/ajustes.json', { cache: 'no-cache' }) };
 window.__bh.productos.catch(function () {}); window.__bh.ajustes.catch(function () {});
 // En el inicio, la imagen principal se pide desde el principio
-if (location.pathname === '/' && (!location.hash || location.hash === '#/')) document.head.insertAdjacentHTML('beforeend', '<link rel="preload" as="image" href="/img/banners/inicio.webp" fetchpriority="high">');
+if ((location.pathname === '/tienda.html' || location.pathname === '/tienda') && (!location.hash || location.hash === '#/')) document.head.insertAdjacentHTML('beforeend', '<link rel="preload" as="image" href="/img/banners/inicio.webp" fetchpriority="high">');
 </script>
 
 <meta property="product:price:amount" content="10.00">
@@ -55,7 +56,7 @@ if (location.pathname === '/' && (!location.hash || location.hash === '#/')) doc
 <a class="skip" href="#main" data-skip>Saltar al contenido</a>
 <header class="hdr" id="hdr"></header>
 <div class="msearch" id="msearch" role="search" data-open="false"></div>
-<main id="main" tabindex="-1"><div class="container seo-page"><nav class="seo-top" aria-label="Principal"><a href="/"><b>BHALLEFFORT</b></a> <a href="/c/ropa/">Ropa</a> <a href="/c/recargas/">Recargas</a> <a href="/c/streaming/">Streaming</a> <a href="/c/rosas/">Rosas</a> <a href="/c/estudiantil/">Estudiantil</a></nav><nav class="crumbs seo-crumbs" aria-label="Ruta"><a href="/">Inicio</a> › <a href="/c/streaming/">Streaming</a> › <a href="/c/streaming/ia/">IA</a> › <span>Gemini Pro 2TB</span></nav>
+<main id="main" tabindex="-1"><div class="container seo-page"><nav class="seo-top" aria-label="Principal"><a href="/"><b>BHALLEFFORT</b></a> <a href="/c/ropa/">Ropa</a> <a href="/c/recargas/">Recargas</a> <a href="/c/streaming/">Streaming</a> <a href="/c/estudiantil/">Estudiantil</a> <a href="/rosas/">Rosse Cab's</a> <a href="/maestro-luis/">Maestro Luis</a></nav><nav class="crumbs seo-crumbs" aria-label="Ruta"><a href="/">Inicio</a> › <a href="/c/streaming/">Streaming</a> › <a href="/c/streaming/ia/">IA</a> › <span>Gemini Pro 2TB</span></nav>
 <article class="seo-prod">
 <img class="seo-img" src="/img/productos/gemini-pro-2tb.webp" alt="Gemini Pro 2TB" fetchpriority="high" decoding="async">
 <div><p class="seo-eyebrow">IA</p><h1>Gemini Pro 2TB</h1>
@@ -63,7 +64,7 @@ if (location.pathname === '/' && (!location.hash || location.hash === '#/')) doc
 <p>La mejor IA de Google potenciada con 2TB de almacenamiento nube.</p>
 
 <p class="seo-note">Producto digital: se entrega por WhatsApp, sin envío.</p>
-<p class="seo-cta"><a class="btn btn-primary btn-lg" href="/#/p/P079">Elegir y agregar al carrito</a> <a class="btn btn-wa btn-lg" href="https://wa.me/593963923399?text=Hola%2C%20tengo%20una%20consulta%20sobre%3A%20Gemini%20Pro%202TB" rel="noopener">Consultar por WhatsApp</a></p>
+<p class="seo-cta"><a class="btn btn-primary btn-lg" href="/tienda.html#/p/P079">Elegir y agregar al carrito</a> <a class="btn btn-wa btn-lg" href="https://wa.me/593963923399?text=Hola%2C%20tengo%20una%20consulta%20sobre%3A%20Gemini%20Pro%202TB" rel="noopener">Consultar por WhatsApp</a></p>
 </div></article>
 <section><h2>Más en IA</h2><ul class="seo-grid"><li><a href="/p/plantillas-contabilidad-p050/"><img src="/img/productos/plantillas-contabilidad.webp" alt="Plantillas Contabilidad" loading="lazy" decoding="async"><span>Plantillas Contabilidad</span><b>$5.00</b></a></li><li><a href="/p/plantillas-streaming-p051/"><img src="/img/productos/plantillas-streaming.webp" alt="Plantillas Streaming" loading="lazy" decoding="async"><span>Plantillas Streaming</span><b>$5.00</b></a></li><li><a href="/p/netflix-p052/"><img src="/img/productos/netflix.webp" alt="Netflix" loading="lazy" decoding="async"><span>Netflix</span><b>$3.75</b></a></li><li><a href="/p/drama-ai-p057/"><img src="/img/productos/drama-aa.webp" alt="Drama AI" loading="lazy" decoding="async"><span>Drama AI</span><b>$4.00</b></a></li><li><a href="/p/canva-premium-p063/"><img src="/img/productos/canva-premium.webp" alt="Canva Premium" loading="lazy" decoding="async"><span>Canva Premium</span><b>$4.00</b></a></li><li><a href="/p/oleada-tv-p064/"><img src="/img/productos/oleada-tv.webp" alt="Oleada TV" loading="lazy" decoding="async"><span>Oleada TV</span><b>$3.00</b></a></li><li><a href="/p/perplexity-pro-p065/"><img src="/img/productos/perplexity-pro.webp" alt="Perplexity Pro" loading="lazy" decoding="async"><span>Perplexity Pro</span><b>$6.00</b></a></li><li><a href="/p/super-grok-p066/"><img src="/img/productos/super-grook.webp" alt="Super Grok" loading="lazy" decoding="async"><span>Super Grok</span><b>$7.00</b></a></li></ul></section>
 </div></main>

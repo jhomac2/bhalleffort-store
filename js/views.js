@@ -280,7 +280,6 @@ function bandaVende() {
 function inicio() {
   const pr = promos();
   const destRopa = destacados(8, 'ropa');
-  const destRosas = destacados(4, 'rosas');
   const prCat = pr.some((p) => p.cat === 'ropa') ? 'ropa' : (pr[0] && pr[0].cat);
   const prHome = pr.filter((p) => p.cat === prCat).slice(0, 4);
   const sorteo = CONFIG.sorteo.activo;
@@ -291,7 +290,6 @@ function inicio() {
     ['ropa', 'Ropa', 'Hombre, mujer, niños y más. Calzado, mochilas y conjuntos.'],
     ['recargas', 'Recargas', 'Claro, Movistar, Tigo, CNT y Ecuabet (+18).'],
     ['digital', 'Streaming', 'Netflix, IA y programas al instante.'],
-    ['rosas', 'Rosas', 'Consulta variedades y precio por bonche.'],
     ['clases', 'Acompañamiento estudiantil', 'Apoyo escolar para EGB.'],
   ];
   return {
@@ -344,14 +342,6 @@ function inicio() {
         <div class="section-head reveal"><div><span class="eyebrow">Destacados</span><h2>Lo que más buscan</h2></div>
           <a class="link-arrow" href="${ruta('ropa')}">Ver ropa ${raw(icon('arrow-right'))}</a></div>
         ${rejilla(destRopa, 'ropa')}
-      </div>
-    </section>` : ''}
-
-    ${destRosas.length ? html`<section class="section" data-color="rose">
-      <div class="container">
-        <div class="section-head reveal"><div><span class="eyebrow">Rosas</span><h2>Para regalar y sorprender</h2></div>
-          <a class="link-arrow" href="${ruta('rosas')}">Ver rosas ${raw(icon('arrow-right'))}</a></div>
-        ${rejilla(destRosas, 'rosas')}
       </div>
     </section>` : ''}
 

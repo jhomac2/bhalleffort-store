@@ -42,7 +42,7 @@ const fin = (t) => { const s = String(t).trim(); return /[.!?…]$/.test(s) ? s 
 const recorta = (t, n) => { const s = String(t).replace(/\s+/g, ' ').trim(); return s.length > n ? s.slice(0, n - 1).trimEnd() + '…' : s; };
 
 // ── Plantilla: el propio index.html con rutas absolutas ─────────────
-const indexSrc = leer('index.html');
+const indexSrc = leer('tienda.html');
 const MARCA_I = ['<!--seo:inicio-->', '<!--/seo:inicio-->'];
 const plantilla = indexSrc
   .replace(new RegExp(`${MARCA_I[0]}[\\s\\S]*?${MARCA_I[1]}`), '')
@@ -67,7 +67,7 @@ function pagina({ titulo, desc, canonica, ogImg, ogTipo = 'website', jsonld = []
 }
 
 const escribe = (rel, txt) => { const f = join(RAIZ, rel); mkdirSync(dirname(f), { recursive: true }); writeFileSync(f, txt); };
-const barra = `<nav class="seo-top" aria-label="Principal"><a href="/"><b>${esc(NOMBRE)}</b></a> <a href="/c/ropa/">Ropa</a> <a href="/c/recargas/">Recargas</a> <a href="/c/streaming/">Streaming</a> <a href="/c/rosas/">Rosas</a> <a href="/c/estudiantil/">Estudiantil</a></nav>`;
+const barra = `<nav class="seo-top" aria-label="Principal"><a href="/"><b>${esc(NOMBRE)}</b></a> <a href="/c/ropa/">Ropa</a> <a href="/c/recargas/">Recargas</a> <a href="/c/streaming/">Streaming</a> <a href="/c/estudiantil/">Estudiantil</a> <a href="/rosas/">Rosse Cab's</a> <a href="/maestro-luis/">Maestro Luis</a></nav>`;
 const wa = (m) => `https://wa.me/${CONFIG.whatsapp}?text=${encodeURIComponent(m)}`;
 const migas = (items) => `<nav class="crumbs seo-crumbs" aria-label="Ruta">${items.map(([t, u], i) => (u ? `<a href="${u}">${esc(t)}</a>` : `<span>${esc(t)}</span>`) + (i < items.length - 1 ? ' › ' : '')).join('')}</nav>`;
 const listaLd = (items) => ({
@@ -76,10 +76,17 @@ const listaLd = (items) => ({
 });
 const tarjetaSeo = (p) => `<li><a href="${urlProducto(p)}">${p.imagenes[0] ? `<img src="${esc(raiz(p.imagenes[0]))}" alt="${esc(p.nombre)}" loading="lazy" decoding="async">` : ''}<span>${esc(p.nombre)}</span><b>${p.opciones.length > 1 ? 'desde ' : ''}${money(desde(p))}</b></a></li>`;
 
+// Las rosas ahora tienen su propia página (/rosas/): el enlace viejo /c/rosas/ lleva allí.
+// (se escribe después de limpiar la carpeta c)
 // ── Limpia lo generado antes ────────────────────────────────────────
 for (const d of ['p', 'c']) if (existsSync(join(RAIZ, d))) rmSync(join(RAIZ, d), { recursive: true });
 
-const urls = [{ loc: DOM + '/', prio: '1.0', cambio: 'weekly' }];
+const urls = [
+  { loc: DOM + '/', prio: '1.0', cambio: 'weekly' },
+  { loc: DOM + '/tienda.html', prio: '0.9', cambio: 'weekly' },
+  { loc: DOM + '/rosas/', prio: '0.9', cambio: 'monthly' },
+  { loc: DOM + '/maestro-luis/', prio: '0.9', cambio: 'monthly' },
+];
 
 // ── Productos ───────────────────────────────────────────────────────
 for (const p of productos) {
@@ -111,7 +118,7 @@ ${p.imagenes[0] ? `<img class="seo-img" src="${esc(raiz(p.imagenes[0]))}" alt="$
 ${p.descripcion ? `<p>${esc(p.descripcion)}</p>` : ''}
 ${p.agotado ? '<p><b>Agotado por ahora.</b> Escríbenos y te avisamos cuando haya.</p>' : ''}
 <p class="seo-note">${esc(envio)}</p>
-<p class="seo-cta"><a class="btn btn-primary btn-lg" href="/#/p/${encodeURIComponent(p.id)}">Elegir y agregar al carrito</a> <a class="btn btn-wa btn-lg" href="${wa('Hola, tengo una consulta sobre: ' + p.nombre)}" rel="noopener">Consultar por WhatsApp</a></p>
+<p class="seo-cta"><a class="btn btn-primary btn-lg" href="/tienda.html#/p/${encodeURIComponent(p.id)}">Elegir y agregar al carrito</a> <a class="btn btn-wa btn-lg" href="${wa('Hola, tengo una consulta sobre: ' + p.nombre)}" rel="noopener">Consultar por WhatsApp</a></p>
 </div></article>
 ${rel.length ? `<section><h2>Más en ${esc(sub || cat.nombre)}</h2><ul class="seo-grid">${rel.map(tarjetaSeo).join('')}</ul></section>` : ''}
 </div>`;
@@ -149,7 +156,7 @@ function paginaCategoria(k, sub) {
 <h1>${esc(nombre)}</h1><p class="seo-lead">${esc(TEXTO[k])}</p>
 ${!sub && subs.length > 1 ? `<p class="seo-subs">${subs.map(([s, n]) => `<a href="${urlCategoria(k, s)}">${esc(n)}</a>`).join(' · ')}</p>` : ''}
 ${lista.length ? `<ul class="seo-grid">${lista.map(tarjetaSeo).join('')}</ul>` : ''}
-<p class="seo-cta"><a class="btn btn-primary btn-lg" href="/#/${cat.slug}${sub ? '/' + sub : ''}">Ver y comprar en la tienda</a> <a class="btn btn-wa btn-lg" href="${wa('Hola, quiero consultar sobre ' + nombre)}" rel="noopener">Consultar por WhatsApp</a></p>
+<p class="seo-cta"><a class="btn btn-primary btn-lg" href="/tienda.html#/${cat.slug}${sub ? '/' + sub : ''}">Ver y comprar en la tienda</a> <a class="btn btn-wa btn-lg" href="${wa('Hola, quiero consultar sobre ' + nombre)}" rel="noopener">Consultar por WhatsApp</a></p>
 </div>`;
   escribe(`${url.slice(1)}index.html`, pagina({
     titulo: `${nombre} · ${NOMBRE}`, desc, canonica: canon, ogImg: abs('img/og.jpg'),
@@ -161,6 +168,8 @@ for (const k of CAT_ORDER) {
   paginaCategoria(k);
   for (const [s] of CATS[k].subs) if (porCat(k, s).length) paginaCategoria(k, s);
 }
+
+escribe('c/rosas/index.html', `<!doctype html><html lang="es-EC"><head><meta charset="utf-8"><title>Rosse Cab's</title><meta name="robots" content="noindex"><link rel="canonical" href="${DOM}/rosas/"><meta http-equiv="refresh" content="0; url=/rosas/"></head><body><a href="/rosas/">Ir a Rosse Cab's</a></body></html>`);
 
 // ── Bloque de enlaces en el inicio (se oculta cuando carga el JS) ───
 const destacados = productos.filter((p) => !p.agotado).slice(0, 12);
@@ -179,7 +188,7 @@ ${MARCA_I[1]}`;
 let idx = indexSrc;
 if (!idx.includes(MARCA_I[0])) idx = idx.replace('<main id="main" tabindex="-1"></main>', `<main id="main" tabindex="-1">${MARCA_I[0]}${MARCA_I[1]}</main>`);
 idx = idx.replace(new RegExp(`${MARCA_I[0]}[\\s\\S]*?${MARCA_I[1]}`), () => bloque);
-writeFileSync(join(RAIZ, 'index.html'), idx);
+writeFileSync(join(RAIZ, 'tienda.html'), idx);
 
 // ── sitemap.xml ─────────────────────────────────────────────────────
 writeFileSync(join(RAIZ, 'sitemap.xml'), `<?xml version="1.0" encoding="UTF-8"?>

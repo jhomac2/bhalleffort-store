@@ -10,6 +10,7 @@ Tienda online de **BHALLEFFORT**: ropa, recargas, streaming, rosas y acompañami
 
 ## Qué tiene
 
+- **Entrada con 3 secciones:** Math Store (la tienda), Rosse Cab's (rosas) y Maestro Luis (constructor), cada una con su diseño, su TikTok y un mismo WhatsApp.
 - **Secciones:** Ropa (hombre, mujer, niños y varios), Streaming (video, IA y programas), Recargas (celulares y Ecuabet), Rosas y Estudiantil.
 - **Carrito** que arma el mensaje de WhatsApp con tu pedido.
 - **Panel de administración** en `/admin/` para subir productos, fotos, banners y cambiar ajustes sin tocar código.
@@ -24,7 +25,12 @@ Todo está explicado paso a paso en la guía: **[GUIA.md](GUIA.md)** (también e
 
 | Archivo o carpeta | Para qué sirve |
 |---|---|
-| `index.html`, `css/`, `js/`, `fonts/`, `img/` | La tienda |
+| `index.html`, `css/hub.css` | La entrada con las 3 puertas |
+| `tienda.html`, `css/styles.css`, `css/tienda-tema.css`, `js/main.js` y demás `js/` | Math Store (la tienda) |
+| `rosas/`, `css/rosas.css`, `js/rosas.js` | Rosse Cab's |
+| `maestro-luis/`, `css/maestro.css`, `js/maestro.js` | Maestro Luis |
+| `js/sec-config.js` | WhatsApp y TikTok de las 3 secciones |
+| `fonts/`, `img/` | Tipografías e imágenes |
 | `productos.json` | Lista de productos |
 | `ajustes.json` | Ajustes del sitio (redes, sorteo, datos legales) |
 | `admin/` | Panel para manejar la tienda |
