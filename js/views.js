@@ -371,8 +371,8 @@ function inicio() {
           <div class="dev-copy">
             <span class="eyebrow">${C.titulo}</span>
             <h2>¿Quieres una página web como esta?</h2>
-            <p>${C.mensaje} Soy <b>${C.nombre}</b>, el diseñador de ${CONFIG.marca.nombre}.</p>
-            <a class="btn btn-primary btn-lg" href="${C.tiktok}" target="_blank" rel="noopener">${raw(brand('tiktok'))} Ver mi TikTok</a>
+            <p>${C.mensaje}</p>
+            <a class="btn btn-primary btn-lg" href="${C.tiktok}" target="_blank" rel="noopener">${raw(brand('tiktok'))} TikTok del diseñador</a>
           </div>
         </div>
       </div>

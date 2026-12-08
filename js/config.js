@@ -108,7 +108,7 @@ export const CONFIG = {
 
   // ── Créditos del diseño ───────────────────────────────────────────
   creditos: {
-    nombre: 'Jhordy Cabascango',
+    nombre: '',
     tiktok: 'https://www.tiktok.com/@jhordycabascango21',
     titulo: 'Diseña conmigo',
     mensaje: 'Yo armo páginas web y tiendas online para negocios, como esta. Mira cómo trabajo en mi TikTok y conversemos de la tuya.',

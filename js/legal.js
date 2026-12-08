@@ -68,7 +68,7 @@ export const LEGAL = {
       <p>La participación se rige por las <a href="#/legal/sorteo">Bases del Sorteo Mensual</a>.</p>
 
       <h2>11. Propiedad intelectual</h2>
-      <p>El diseño y desarrollo del sitio es obra de Jhordy Cabascango. Los textos, logotipos y fotos propios de ${esc(C.marca.nombre)} no pueden copiarse ni usarse sin autorización.</p>
+      <p>El diseño y desarrollo del sitio es obra de su diseñador. Los textos, logotipos y fotos propios de ${esc(C.marca.nombre)} no pueden copiarse ni usarse sin autorización.</p>
 
       <h2>12. Responsabilidad</h2>
       <p>Procuramos que la información del sitio sea correcta, pero puede haber errores o cambios. No respondemos por interrupciones del sitio, fallos de WhatsApp o de terceros, ni por hechos de fuerza mayor. Esto no limita los derechos que la ley reconoce al consumidor.</p>
@@ -340,7 +340,7 @@ export const LEGAL = {
       </ul>
       <div class="callout"><b>Pago oficial.</b> Los pagos se reciben únicamente a nombre de <b>${esc(C.pago.titular)}</b>. Si te piden pagar a otro nombre o cuenta, no lo hagas y verifica con nosotros por los canales de arriba.</div>
       <h2>Diseño del sitio</h2>
-      <p>Diseñado por <a href="${esc(C.creditos.tiktok)}" target="_blank" rel="noopener">${esc(C.creditos.nombre)}</a>.</p>
+      <p>Diseñado por <a href="${esc(C.creditos.tiktok)}" target="_blank" rel="noopener" aria-label="TikTok del diseñador">TikTok</a>.</p>
     `,
   },
 
