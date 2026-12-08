@@ -58,7 +58,6 @@ function pintarCabecera() {
     CONFIG.vende.activo ? html`<a class="nav-a nav-sell" href="#/vende" data-nav="vende">Vende con nosotros</a>` : '',
   ];
   const barra = html`<div class="topbar"><div class="container">
-      <a class="topbar-hub" href="/">${raw(icon('arrow-right', 'flip'))} Todas las secciones</a>
       <span>${raw(icon('zap'))} ${CONFIG.marca.atencion} por WhatsApp</span>
       <span>${raw(icon('truck'))} Envío gratis desde ${money(CONFIG.envio.gratisDesde)}</span>
       <span>${raw(icon('map-pin'))} Local en ${CONFIG.legal.ciudad}</span>

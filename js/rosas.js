@@ -55,6 +55,21 @@
     mas.querySelectorAll('figure').forEach(function (x) { x.hidden = !(f === 'todas' || x.getAttribute('data-g') === f); });
   });
 
+  // ── Pila 3D de variedades (se mueve sola; toca una para traerla al frente) ──
+  var deck = $('#deck'), act = 0, tm;
+  deck.insertAdjacentHTML('afterbegin', VARIEDADES.map(function (v, i) { return '<div class="dk" data-i="' + i + '"><img src="/img/rosas/' + v.f + '" alt="" width="1000" height="800"' + (i < 3 ? '' : ' loading="lazy"') + '></div>'; }).join(''));
+  var cards = deck.querySelectorAll('.dk');
+  function poner() {
+    cards.forEach(function (c, i) { c.setAttribute('data-p', (i - act + VARIEDADES.length) % VARIEDADES.length); });
+    $('#dktag').innerHTML = 'Variedad: <b>' + VARIEDADES[act].n + '</b>';
+  }
+  function auto() { clearInterval(tm); if (!matchMedia('(prefers-reduced-motion: reduce)').matches) tm = setInterval(function () { act = (act + 1) % VARIEDADES.length; poner(); }, 3200); }
+  deck.addEventListener('click', function (e) { var c = e.target.closest('.dk'); if (!c) return; act = +c.getAttribute('data-i'); poner(); auto(); });
+  poner(); auto();
+  // Cinta con los nombres
+  var nombres = VARIEDADES.map(function (v) { return '<span>' + v.n + '</span>'; }).join('') + '<span>Tierra de Dios</span><span>Roses that tell your story</span>';
+  $('#marq').innerHTML = nombres + nombres + nombres + nombres;
+
   // ── Pétalos que caen ──
   if (!matchMedia('(prefers-reduced-motion: reduce)').matches) {
     var cols = ['#ff9bb8', '#ff6b9a', '#ffc2d1', '#f0c987', '#ff4f86'], h = '';

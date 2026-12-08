@@ -140,9 +140,9 @@ export const CONFIG = {
 
   // ── Colores de la marca (se aplican al cargar) ────────────────────
   paleta: {
-    principal: '#1352D6', // azul de botones, enlaces y detalles
-    oscuro: '#0B2A6B', // azul marino (barra superior, bloques oscuros)
-    acento: '#F5A300', // ámbar del contador del carrito y avisos
+    principal: '#3f6df5', // azul eléctrico de botones, enlaces y detalles
+    oscuro: '#0a0d2e', // azul noche (barra superior, bloques oscuros)
+    acento: '#ffc247', // ámbar del contador del carrito y avisos
   },
 
   provincias: [

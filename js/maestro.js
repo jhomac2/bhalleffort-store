@@ -19,4 +19,24 @@
     // Las fotos reales reemplazan a los espacios de ejemplo (si hay pocas, quedan algunos espacios al final)
     g.innerHTML = fotos + vacios(Math.min(lista.length, ESPACIOS.length));
   });
+
+  // Cinta de obra
+  var P = ['Planos', 'Puentes', 'Alcantarillas', 'Jardinería', 'Construcción', 'Obras en general'], c = P.map(function (x) { return '<span>' + x + '</span>'; }).join('');
+  document.querySelector('#tape').innerHTML = c + c + c + c;
+  // Cotizador rápido: arma el mensaje y abre WhatsApp
+  document.querySelector('#qform').addEventListener('submit', function (e) {
+    e.preventDefault();
+    var tipo = document.querySelector('#qtipo').value, lugar = document.querySelector('#qlugar').value.trim();
+    window.open(waLink('Hola Maestro Luis, quiero cotizar: ' + tipo + (lugar ? ' en ' + lugar : '') + '.'), '_blank', 'noopener');
+  });
+  // Llamar: usa el mismo número del WhatsApp
+  document.querySelectorAll('[data-call]').forEach(function (a) { a.href = 'tel:+' + BH.whatsapp; });
+  // Escena con profundidad: las capas se mueven un poco con el ratón
+  var sc = document.querySelector('#scene');
+  if (matchMedia('(hover: hover) and (pointer: fine)').matches && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    document.querySelector('.hero-m').addEventListener('pointermove', function (e) {
+      var x = e.clientX / innerWidth - .5;
+      sc.querySelectorAll('svg').forEach(function (s) { s.style.transform = 'translateX(' + (-x * s.getAttribute('data-depth')).toFixed(1) + 'px)'; });
+    });
+  }
 })();

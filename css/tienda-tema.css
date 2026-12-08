@@ -1,34 +1,67 @@
 /* ═══════════════════════════════════════════════════════════════════
-   MAX STORE · tema de la tienda
-   Mismo diseño de siempre, con un fondo menos blanco: azul cielo suave,
-   barra superior con degradado y detalles de color. Para volver al
-   blanco de antes, borra este archivo (y la línea que lo llama en tienda.html).
+   MATH STORE · tema "Noche neón"
+   Fondo azul noche con luces de color (azul, violeta y fucsia), paneles
+   oscuros con brillo y detalles ámbar. Todo se maneja con las variables
+   de abajo: cambia los colores aquí y se actualiza toda la tienda.
    ═══════════════════════════════════════════════════════════════════ */
 :root {
-  --bg: #e8eeff;
-  --bg-2: #dbe4ff;
-  --bg-3: #cbd8fb;
-  --panel-2: #f1f5ff;
-  --ghost: #dfe8fd;
-  --glass: #e1e9fd;
-  --glass-2: #d2dffb;
-  --line: #c8d5f2;
-  --line-2: #b4c4e8;
-  --brand-soft: #d9e6ff;
+  color-scheme: dark;
+  --bg: #0d1030; --bg-2: #131846; --bg-3: #1b2160;
+  --panel: #161b4d; --panel-2: #1d2460; --field: #10143c;
+  --ghost: #222a70; --glass: #1a2154; --glass-2: #252d78;
+  --ink: #f4f5ff; --ink-2: #d8dbff; --muted: #a4abe6; --ink-on: #f4f5ff;
+  --line: rgba(160, 175, 255, .16); --line-2: rgba(160, 175, 255, .28);
+  --brand-2: #6b92ff; --brand-soft: rgba(91, 140, 255, .2);
+  --accent-soft: rgba(255, 194, 71, .16); --accent-deep: #ffc247;
+  --ok: #4ade80; --wa: #19b45a; --danger: #ff5d7a;
+  --sh-1: 0 1px 2px rgba(0, 0, 0, .35); --sh-2: 0 10px 26px -10px rgba(0, 0, 0, .6); --sh-3: 0 28px 60px -20px rgba(0, 0, 0, .7);
 }
+[data-color] { --c-soft: color-mix(in srgb, var(--c) 26%, var(--panel)); --c-glow: color-mix(in srgb, var(--c) 60%, #fff); }
+[data-color='blue'] { --c: #4d7dff; } [data-color='teal'] { --c: #19c3b4; } [data-color='violet'] { --c: #8a5bff; }
+[data-color='rose'] { --c: #ff4f93; } [data-color='green'] { --c: #3ddc84; } [data-color='coral'] { --c: #ff7448; } [data-color='gold'] { --c: #ffc247; }
+html { background: #0d1030; }
 body {
   background:
-    radial-gradient(1100px 520px at 12% -6%, rgba(86, 124, 255, .30), transparent 60%),
-    radial-gradient(900px 520px at 100% 8%, rgba(167, 112, 255, .22), transparent 60%),
-    radial-gradient(900px 600px at 50% 110%, rgba(34, 211, 238, .18), transparent 60%),
-    var(--bg);
+    radial-gradient(900px 560px at 6% -4%, rgba(77, 125, 255, .38), transparent 62%),
+    radial-gradient(800px 560px at 100% 6%, rgba(168, 85, 247, .30), transparent 60%),
+    radial-gradient(900px 620px at 50% 108%, rgba(255, 79, 147, .20), transparent 62%),
+    #0d1030;
   background-attachment: fixed;
 }
-.topbar { background: linear-gradient(90deg, #0b2a6b, #2b3fb8 55%, #6a3fd0) !important; }
+::selection { background: #3f6df5; color: #fff; }
+.hdr { background: color-mix(in srgb, #0d1030 78%, transparent) !important; border-bottom: 1px solid var(--line); }
+.topbar { background: linear-gradient(90deg, #1d2a8c, #5b34c9 55%, #c43a8a) !important; }
 .topbar .container { white-space: nowrap; }
-.topbar .topbar-hub { font-weight: 800; padding: 3px 12px 3px 8px; border-radius: 999px; background: rgba(255,255,255,.16); transition: background .18s cubic-bezier(.23,1,.32,1), transform .16s cubic-bezier(.23,1,.32,1); }
-.topbar .topbar-hub .flip { transform: scaleX(-1); }
-.topbar .topbar-hub:active { transform: scale(.97); }
-@media (hover: hover) and (pointer: fine) { .topbar .topbar-hub:hover { background: rgba(255,255,255,.28); } }
-.hdr { background: rgba(240, 245, 255, .86) !important; backdrop-filter: saturate(1.4) blur(14px); -webkit-backdrop-filter: saturate(1.4) blur(14px); }
-.footer { background: linear-gradient(180deg, #0b2a6b, #07194a) !important; }
+.footer { background: linear-gradient(180deg, #0f1340, #080a24) !important; }
+.footer .brand-mark, .brand-mark { color: #fff; }
+/* Fotos de producto: marco claro para que se vean bien sobre el fondo oscuro */
+.card-media { background: linear-gradient(160deg, #eef1ff, #dfe5ff) !important; }
+.card { box-shadow: inset 0 0 0 1px var(--line), 0 18px 34px -22px rgba(0, 0, 0, .8); }
+@media (hover: hover) and (pointer: fine) { .card:hover { box-shadow: inset 0 0 0 1.5px color-mix(in srgb, var(--c) 70%, transparent), 0 26px 44px -22px color-mix(in srgb, var(--c) 55%, #000); } }
+.hero-pill, .hero-arrow { color: var(--ink); }
+.btn-white { background: #fff !important; color: #10143c !important; }
+.orb::before, .orb::after { background: #fff; }
+.toast button { background: #fff !important; color: #10143c !important; }
+.sell .btn-white:hover { background: #eef3ff !important; }
+.ecu .btn-cyan { background: #fff !important; color: #10143c !important; }
+.input, select.input, .search-field input { color: var(--ink); }
+.input::placeholder, .search-field input::placeholder { color: var(--muted); opacity: .9; }
+.pend { background: #ffd54a; }
+/* Barra de secciones */
+.topbar .topbar-hub { display: none; }
+[data-color], :root { --c-deep: color-mix(in srgb, var(--c) 55%, #fff); }
+/* La lámina grande del inicio es una "tarjeta clara" flotando sobre el fondo oscuro */
+.slide { --ink: #0f1a35; --ink-2: #2c3a5c; --muted: #4b5877; --line: #d9e2f5; background: linear-gradient(125deg, #b9ccff, #d9c9ff 90%) !important; box-shadow: 0 0 0 1.5px rgba(160, 175, 255, .35), 0 40px 80px -30px rgba(77, 125, 255, .55), 0 0 90px -20px rgba(168, 85, 247, .45) !important; }
+.slide .hero-pill { background: #fff; color: #2c3a5c; box-shadow: inset 0 0 0 1px #d9e2f5; }
+.slide .btn-white { background: #fff !important; color: #0f1a35 !important; box-shadow: inset 0 0 0 1.5px #c4d0ea; }
+.slide-copy h1 span, .slide-copy h2 span { color: #2f5be0; }
+/* Cabecera de cada categoría: tarjeta clara (sus imágenes son claras) */
+.banner-box { --ink: #0f1a35; --ink-2: #2c3a5c; --muted: #4b5877; --line: #d9e2f5; background: linear-gradient(125deg, #b9ccff, #d9c9ff 90%) !important; box-shadow: 0 0 0 1.5px rgba(160, 175, 255, .35), 0 40px 80px -30px rgba(77, 125, 255, .5) !important; }
+.banner-box .crumbs a, .banner-box .crumbs span { color: #2c3a5c; }
+.banner-box .btn-ghost, .banner-box .fol { color: #fff; }
+/* Etiquetas, pestañas y avisos que usaban el color de texto como fondo */
+.flag, .flag.age { background: #2a3290 !important; color: #fff; }
+.tab[aria-current='true'] { background: var(--brand) !important; color: #fff !important; }
+.legal-nav a[aria-current='page'] { background: var(--brand) !important; color: #fff !important; }
+.toast { background: #252d78 !important; color: #fff !important; box-shadow: 0 16px 32px -12px rgba(0, 0, 0, .7), 0 0 0 1px var(--line-2); }
+.hero-dots button::before { background: rgba(160, 175, 255, .35); }
