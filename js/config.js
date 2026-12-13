@@ -11,9 +11,9 @@ export const CONFIG = {
     nombre: 'BHALLEFFORT',
     eslogan: 'Lo mejor al mejor precio',
     atencion: 'Atención al instante', // frase que aparece en el inicio y en el botón flotante de WhatsApp
-    heroTitulo: 'Ropa, recargas y streaming', // título grande del inicio (primera parte)
-    heroResalte: 'en Tabacundo.', // segunda parte del título, sale en azul
-    heroBajada: 'También rosas y acompañamiento estudiantil. Arma tu carrito y confirma por WhatsApp; retira en el local o te lo enviamos.', // texto bajo el título
+    heroTitulo: 'Desata tu', // título grande del inicio (primera parte)
+    heroResalte: 'poder de compra', // segunda parte del título, sale en dorado
+    heroBajada: 'Importados, streaming, recargas y plantillas. Arma tu carrito y confirma por WhatsApp.', // texto bajo el título
     heroImagen: 'img/banners/inicio.webp', // imagen de la primera lámina del carrusel (1600 × 640 px)
     logo: 'img/logo.webp', // se sube con el panel /admin/ (ver GUIA.md). Si no existe, se usa un monograma.
     dominio: 'https://bhalleffort.com',
@@ -80,7 +80,7 @@ export const CONFIG = {
 
   // ── Envíos ────────────────────────────────────────────────────────
   envio: {
-    costo: 3.5, // productos físicos (ropa) cuando el pedido no llega al mínimo
+    costo: 3.5, // productos físicos (importados y varios) cuando el pedido no llega al mínimo
     gratisDesde: 50, // envío gratis desde este total
     paisesRosas: ['Ecuador', 'Perú', 'Colombia'], // las rosas se acuerdan por WhatsApp
   },
@@ -109,7 +109,7 @@ export const CONFIG = {
   // ── Créditos del diseño ───────────────────────────────────────────
   creditos: {
     nombre: '',
-    tiktok: 'https://www.tiktok.com/@jhordycabascango21',
+    tiktok: 'https://www.tiktok.com/@cabascango.cyber',
     titulo: 'Diseña conmigo',
     mensaje: 'Yo armo páginas web y tiendas online para negocios, como esta. Mira cómo trabajo en mi TikTok y conversemos de la tuya.',
   },

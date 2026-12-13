@@ -52,22 +52,22 @@ const plantilla = indexSrc
 function pagina({ titulo, desc, canonica, ogImg, ogTipo = 'website', jsonld = [], ruta, cuerpo, extraMeta = '' }) {
   const ld = jsonld.map((o) => `<script type="application/ld+json">${JSON.stringify(o).replace(/</g, '\\u003c')}</script>`).join('\n');
   let h = plantilla
-    .replace(/<title>[\s\S]*?<\/title>/, `<title>${esc(titulo)}</title>`)
-    .replace(/<meta name="description"[^>]*>/, `<meta name="description" content="${esc(desc)}">`)
-    .replace(/<link rel="canonical"[^>]*>/, `<link rel="canonical" href="${esc(canonica)}">`)
+    .replace(/<title>[\s\S]*?<\/title>/, () => `<title>${esc(titulo)}</title>`)
+    .replace(/<meta name="description"[^>]*>/, () => `<meta name="description" content="${esc(desc)}">`)
+    .replace(/<link rel="canonical"[^>]*>/, () => `<link rel="canonical" href="${esc(canonica)}">`)
     .replace(/<meta property="og:type"[^>]*>/, `<meta property="og:type" content="${ogTipo}">`)
-    .replace(/<meta property="og:url"[^>]*>/, `<meta property="og:url" content="${esc(canonica)}">`)
-    .replace(/<meta property="og:title"[^>]*>/, `<meta property="og:title" content="${esc(titulo)}">`)
-    .replace(/<meta property="og:description"[^>]*>/, `<meta property="og:description" content="${esc(desc)}">`)
-    .replace(/<meta property="og:image" [^>]*>/, `<meta property="og:image" content="${esc(ogImg)}">`)
+    .replace(/<meta property="og:url"[^>]*>/, () => `<meta property="og:url" content="${esc(canonica)}">`)
+    .replace(/<meta property="og:title"[^>]*>/, () => `<meta property="og:title" content="${esc(titulo)}">`)
+    .replace(/<meta property="og:description"[^>]*>/, () => `<meta property="og:description" content="${esc(desc)}">`)
+    .replace(/<meta property="og:image" [^>]*>/, () => `<meta property="og:image" content="${esc(ogImg)}">`)
     .replace(/<meta property="og:image:width"[^>]*>\s*<meta property="og:image:height"[^>]*>/, ogImg.endsWith('og.jpg') ? '<meta property="og:image:width" content="1200">\n<meta property="og:image:height" content="630">' : '')
-    .replace('</head>', `${extraMeta}${ld}\n<script>window.__BH_RUTA=${JSON.stringify(ruta)}</script>\n</head>`)
-    .replace(/<main id="main" tabindex="-1"><\/main>/, `<main id="main" tabindex="-1">${cuerpo}</main>`);
+    .replace('</head>', () => `${extraMeta}${ld}\n<meta name="bh-ruta" content="${esc(ruta)}">\n</head>`)
+    .replace(/<main id="main" tabindex="-1"><\/main>/, () => `<main id="main" tabindex="-1">${cuerpo}</main>`);
   return h;
 }
 
 const escribe = (rel, txt) => { const f = join(RAIZ, rel); mkdirSync(dirname(f), { recursive: true }); writeFileSync(f, txt); };
-const barra = `<nav class="seo-top" aria-label="Principal"><a href="/"><b>${esc(NOMBRE)}</b></a> <a href="/c/ropa/">Ropa</a> <a href="/c/recargas/">Recargas</a> <a href="/c/streaming/">Streaming</a> <a href="/c/estudiantil/">Estudiantil</a> <a href="/rosas/">Rosse Cab's</a> <a href="/maestro-luis/">Maestro Luis</a></nav>`;
+const barra = `<nav class="seo-top" aria-label="Principal"><a href="/"><b>${esc(NOMBRE)}</b></a> ${CAT_ORDER.map((k) => `<a href="${urlCategoria(k)}">${esc(CATS[k].nombre)}</a>`).join(' ')} <a href="/rosas/">Rosse Cab's</a> <a href="/maestro-luis/">Contratista</a></nav>`;
 const wa = (m) => `https://wa.me/${CONFIG.whatsapp}?text=${encodeURIComponent(m)}`;
 const migas = (items) => `<nav class="crumbs seo-crumbs" aria-label="Ruta">${items.map(([t, u], i) => (u ? `<a href="${u}">${esc(t)}</a>` : `<span>${esc(t)}</span>`) + (i < items.length - 1 ? ' › ' : '')).join('')}</nav>`;
 const listaLd = (items) => ({
@@ -96,11 +96,11 @@ for (const p of productos) {
   const canon = abs(url);
   const precio = desde(p);
   const envio = cat.envio === 'fisico'
-    ? `Envío ${money(CONFIG.envio.costo)}; gratis desde ${money(CONFIG.envio.gratisDesde)} de compra en ropa.`
+    ? `Envío ${money(CONFIG.envio.costo)}; gratis desde ${money(CONFIG.envio.gratisDesde)} de compra.`
     : cat.envio === 'acordar' ? 'El envío de rosas se acuerda por WhatsApp.' : 'Producto digital: se entrega por WhatsApp, sin envío.';
   const desc = recorta(`${fin(p.nombre)}${p.descripcion ? ' ' + fin(p.descripcion) : ''} ${p.opciones.length > 1 ? 'Desde ' : ''}${money(precio)} en ${NOMBRE}, Tabacundo (Ecuador). Pide por WhatsApp.`, 158);
   const migaItems = [['Inicio', '/'], [cat.nombre, urlCategoria(p.cat)], ...(sub ? [[sub, urlCategoria(p.cat, p.sub)]] : []), [p.nombre, null]];
-  const rel = porCat(p.cat, p.cat === 'ropa' ? p.sub : null).filter((x) => x.id !== p.id).slice(0, 8);
+  const rel = porCat(p.cat, p.sub || null).filter((x) => x.id !== p.id).slice(0, 8);
   const ld = {
     '@context': 'https://schema.org', '@type': 'Product', name: p.nombre, description: p.descripcion || p.nombre, sku: p.id,
     image: p.imagenes.map(abs), brand: { '@type': 'Brand', name: NOMBRE },
@@ -132,11 +132,10 @@ ${rel.length ? `<section><h2>Más en ${esc(sub || cat.nombre)}</h2><ul class="se
 
 // ── Categorías y subcategorías ──────────────────────────────────────
 const TEXTO = {
-  ropa: 'Ropa, calzado y accesorios para hombre, mujer y niños. Retira en nuestro local de Tabacundo o te lo enviamos a todo el Ecuador.',
-  recargas: 'Recargas de Claro, Movistar, Tigo y CNT, y servicio Ecuabet para mayores de 18 años. Se entregan por WhatsApp.',
+  importados: 'Productos importados de tecnología, hogar, belleza y accesorios. Pide por WhatsApp y te lo enviamos a todo el Ecuador.',
+  varios: 'De todo un poco: productos variados a buen precio. Pide por WhatsApp y retira o recibe en casa.',
   digital: 'Cuentas de streaming, inteligencia artificial y programas. Te los entregamos por WhatsApp después de confirmar tu pago.',
-  rosas: 'Rosas por bonche con envío a Ecuador, Perú y Colombia. Escríbenos y te enviamos las variedades disponibles y su precio.',
-  clases: 'Acompañamiento estudiantil para EGB, a cargo de una Licenciada en Ciencias de la Educación Básica. Consulta horarios y cupos por WhatsApp.',
+  excel: 'Plantillas de Excel listas para tu negocio y cursos para aprender. Se entregan por WhatsApp después de confirmar tu pago.',
 };
 function paginaCategoria(k, sub) {
   const cat = CATS[k];

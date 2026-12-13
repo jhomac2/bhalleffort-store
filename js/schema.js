@@ -2,38 +2,34 @@
 // "envio": fisico = cobra envío según reglas · digital = sin envío · acordar = se acuerda por WhatsApp
 
 export const CATS = {
-  ropa: {
-    slug: 'ropa',
-    nombre: 'Ropa',
-    banner: 'img/banners/ropa.webp',
-    bajada: 'Hombre, mujer, niños y más',
-    color: 'blue',
+  importados: {
+    slug: 'importados',
+    nombre: 'Productos importados',
+    banner: 'img/banners/importados.webp',
+    bajada: 'Lo más top, traído para ti',
+    color: 'orange',
     envio: 'fisico',
-    media: '3 / 4',
+    media: '1 / 1',
     subs: [
-      ['hombre', 'Hombre'],
-      ['mujer', 'Mujer'],
-      ['ninos', 'Niños y Niñas'],
-      ['varios', 'Varios'],
+      ['tecnologia', 'Tecnología'],
+      ['hogar', 'Hogar'],
+      ['belleza', 'Belleza'],
+      ['accesorios', 'Accesorios'],
     ],
   },
-  recargas: {
-    slug: 'recargas',
-    nombre: 'Recargas',
-    banner: 'img/banners/recargas.webp',
-    bajada: 'Celulares, videojuegos y Ecuabet',
-    color: 'teal',
-    envio: 'digital',
-    media: '16 / 10',
-    subs: [
-      ['celulares', 'Celulares'],
-      ['videojuegos', 'Videojuegos'],
-      ['ecuabet', 'Ecuabet +18'],
-    ],
+  varios: {
+    slug: 'varios',
+    nombre: 'Varios',
+    banner: 'img/banners/varios.webp',
+    bajada: 'De todo un poco',
+    color: 'pink',
+    envio: 'fisico',
+    media: '1 / 1',
+    subs: [],
   },
   digital: {
     slug: 'streaming',
-    nombre: 'Streaming',
+    nombre: 'Streaming y programas',
     banner: 'img/banners/streaming.webp',
     bajada: 'Cuentas, IA y programas al instante',
     color: 'violet',
@@ -45,31 +41,31 @@ export const CATS = {
       ['video', 'Video y Entretenimiento'],
     ],
   },
-  rosas: {
-    slug: 'rosas',
-    nombre: 'Rosas',
-    banner: 'img/banners/rosas.webp',
-    bajada: 'Por bonche, a Ecuador, Perú y Colombia',
-    color: 'rose',
-    envio: 'acordar',
-    media: '3 / 4',
-    subs: [],
-  },
-  clases: {
-    slug: 'estudiantil',
-    nombre: 'Acompañamiento estudiantil',
-    banner: 'img/banners/estudiantil.webp',
-    bajada: 'Apoyo escolar para EGB',
+  excel: {
+    slug: 'plantillas',
+    nombre: 'Plantillas Excel y cursos',
+    banner: 'img/banners/plantillas.webp',
+    bajada: 'Organiza tu negocio y aprende',
     color: 'green',
     envio: 'digital',
-    media: '16 / 10',
-    subs: [],
+    media: '1 / 1',
+    subs: [
+      ['plantillas', 'Plantillas Excel'],
+      ['cursos', 'Cursos'],
+    ],
   },
 };
 
-export const CAT_ORDER = ['ropa', 'recargas', 'digital', 'clases'];
+export const CAT_ORDER = ['importados', 'varios', 'digital', 'excel'];
 
-// Las claves internas (digital, clases) no cambian para no tocar productos.json.
+// Secciones especiales de Math Store (no tienen productos: llevan a WhatsApp)
+export const ESPECIALES = {
+  recargas: { nombre: 'Recargas', bajada: 'Todas las operadoras · Ecuabet · Doradobet' },
+  estudiantil: { nombre: 'IA para estudiantes', bajada: 'Te ayudamos a usar la IA en tus estudios' },
+  servicios: { nombre: 'Sistemas y páginas web', bajada: 'Sistemas de ventas, webs, automatizaciones y cursos de IA' },
+};
+
+// Las claves internas (como digital) no cambian para no tocar productos.json.
 // Lo que ve el cliente (nombre y dirección web) es el "slug" y el "nombre".
 export const catPorSlug = (s) => CAT_ORDER.find((k) => CATS[k].slug === s || k === s) || null;
 export const ruta = (k) => `#/${CATS[k]?.slug || k}`;
@@ -96,8 +92,8 @@ export function subNombre(cat, sub) {
 
 // Icono de línea de cada sección (nombres de js/icons.js)
 export const ICONO = {
-  ropa: 'shirt', recargas: 'smartphone', digital: 'clapperboard', rosas: 'flower-2',
-  clases: 'graduation-cap', promos: 'badge-percent', sorteo: 'ticket', vende: 'store',
+  importados: 'package', varios: 'box', digital: 'tv', excel: 'sheet',
+  recargas: 'smartphone', estudiantil: 'grad', servicios: 'code', promos: 'zap',
 };
 
 // ── Direcciones de las páginas estáticas (las genera tools/build-seo.mjs) ──

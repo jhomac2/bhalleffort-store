@@ -1,11 +1,13 @@
 <!doctype html>
-<html lang="es-EC">
+<html lang="es-EC" data-sec="hub" data-sin-barra>
 <head>
 <meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self'; connect-src 'self'; frame-src https://www.google.com; media-src 'self' blob:; form-action 'self'; base-uri 'self'; object-src 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>BHALLEFFORT · Math Store, Rosse Cab's y Maestro Luis</title>
-<meta name="description" content="Tres negocios en Pedro Moncayo, Ecuador: Math Store (ropa, recargas y streaming), Rosse Cab's (rosas nacionales y de exportación) y Maestro Luis (constructor: planos, puentes, alcantarillas y jardinería).">
-<meta name="theme-color" content="#1c1250">
+<title>BHALLEFFORT · Math Store, Rosse Cab's y Contratista</title>
+<meta name="description" content="Tres mundos en Pedro Moncayo, Ecuador: Math Store (productos importados, streaming, recargas y plantillas), Rosse Cab's (rosas nacionales y de exportación) y Contratista Maestro Luis (planos, puentes, alcantarillas y jardinería).">
+<meta name="theme-color" content="#070b24">
 <meta name="robots" content="index,follow,max-image-preview:large">
 <link rel="canonical" href="https://bhalleffort.com/">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
@@ -13,114 +15,69 @@
 <meta property="og:site_name" content="BHALLEFFORT">
 <meta property="og:locale" content="es_EC">
 <meta property="og:url" content="https://bhalleffort.com/">
-<meta property="og:title" content="BHALLEFFORT · Math Store, Rosse Cab's y Maestro Luis">
-<meta property="og:description" content="Ropa y recargas, rosas de exportación y obras de construcción. Elige a dónde quieres entrar.">
+<meta property="og:title" content="BHALLEFFORT · Elige tu mundo">
+<meta property="og:description" content="Math Store, Rosse Cab's y Contratista. Un solo WhatsApp para todo.">
 <meta property="og:image" content="https://bhalleffort.com/img/og.jpg">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="preload" href="/fonts/bricolage-latin.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/css/sec.css">
-<link rel="stylesheet" href="/css/switcher.css">
+<link rel="preload" href="/fonts/bangers-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/css/bh.css">
 <link rel="stylesheet" href="/css/hub.css">
-<script>
-// Enlaces viejos de la tienda (bhalleffort.com/#/ropa, etc.) siguen funcionando
-(function () { var h = location.hash; if (h && h.length > 2 && /^#\//.test(h)) { if (/^#\/rosas(\/|$)/.test(h)) location.replace('/rosas/'); else location.replace('/tienda.html' + h); } })();
-</script>
+<script src="/js/hub-redir.js"></script>
 <script type="application/ld+json">
-{ "@context": "https://schema.org", "@type": "Organization", "name": "BHALLEFFORT", "url": "https://bhalleffort.com/", "logo": "https://bhalleffort.com/img/logo.webp",
+{ "@context": "https://schema.org", "@type": "Organization", "name": "BHALLEFFORT", "url": "https://bhalleffort.com/", "logo": "https://bhalleffort.com/img/logo-bhalleffort.webp",
   "telephone": "+593963923399", "address": { "@type": "PostalAddress", "addressRegion": "Pichincha", "addressCountry": "EC" },
   "sameAs": ["https://www.tiktok.com/@bhalleffort3", "https://www.tiktok.com/@rossecabs"] }
 </script>
 </head>
 <body class="hub">
-<a class="skip" href="#puertas">Ir a las secciones</a>
-<div class="blobs" aria-hidden="true"><i></i><i></i><i></i></div>
-<div class="dots" aria-hidden="true"></div>
+<a class="skip" href="#mundos">Ir a las secciones</a>
+<div class="hub-bg" aria-hidden="true"><i class="au a1"></i><i class="au a2"></i><i class="au a3"></i><div class="stars"></div><div class="stars s2"></div></div>
 
+<main id="contenido">
+  <header class="hub-hero">
+    <a class="hub-logo" href="/" data-poder aria-label="BHALLEFFORT"><span class="hub-ring" aria-hidden="true"></span><img src="/img/logo-bhalleffort.webp" alt="Logo de BHALLEFFORT" width="220" height="220" fetchpriority="high"></a>
+    <h1 class="pow hub-t"><span class="sr-only">BHALLEFFORT: </span>Elige tu <em>mundo</em></h1>
+    <p class="hub-sub">Tres negocios, un solo WhatsApp. Toca una puerta y entra.</p>
+  </header>
 
-
-<main id="puertas">
-  <section class="hero wrap">
-    <span class="eyebrow" data-i="sparkles">Pedro Moncayo · Ecuador</span>
-    <h1>Tres negocios,<br><em>una familia.</em></h1>
-    <p>Ropa y recargas, rosas que viajan al mundo y obras que se quedan firmes. Elige a dónde quieres entrar.</p>
+  <section class="mundos" id="mundos" aria-label="Secciones">
+    <a class="mundo m-math rv" href="/tienda.html" data-tilt="10">
+      <span class="m-scene" aria-hidden="true"><i class="m-lines"></i><i class="m-shuri s1"></i><i class="m-shuri s2"></i><i class="m-shuri s3"></i></span>
+      <img class="m-logo" src="/img/logo.webp" alt="" width="150" height="150" loading="lazy">
+      <span class="m-bg" style="background-image:url(/img/anime/fondo-math.webp)" aria-hidden="true"></span><img class="pose m-char" src="/img/anime/kai-poder.webp" alt="" loading="lazy">
+      <span class="m-txt"><b class="pow">Math <em>Store</em></b><small>Importados · Streaming · Recargas · Plantillas</small></span>
+      <span class="m-go">Entrar ›</span>
+    </a>
+    <a class="mundo m-rosas rv" href="/rosas/" data-tilt="10" style="--i:1">
+      <span class="m-scene" aria-hidden="true"><i class="pt"></i><i class="pt"></i><i class="pt"></i><i class="pt"></i><i class="pt"></i><i class="pt"></i></span>
+      <img class="m-logo" src="/img/rosas/logo-rosse-cabs.webp" alt="" width="150" height="200" loading="lazy">
+      <span class="m-bg" style="background-image:url(/img/anime/fondo-rosas.webp)" aria-hidden="true"></span><img class="pose m-char" src="/img/anime/rin.webp" alt="" loading="lazy">
+      <span class="m-txt"><b class="pow">Rosse <em>Cab's</em></b><small>Rosas reales · Holograma · Exportación</small></span>
+      <span class="m-go">Entrar ›</span>
+    </a>
+    <a class="mundo m-obra rv" href="/maestro-luis/" data-tilt="10" style="--i:2">
+      <span class="m-scene" aria-hidden="true"><i class="grua"></i><i class="cinta"></i></span>
+      <span class="m-bg" style="background-image:url(/img/anime/fondo-obra.webp)" aria-hidden="true"></span><img class="pose m-char" src="/img/anime/bolt.webp" alt="" loading="lazy">
+      <span class="m-txt"><b class="pow">Contra<em>tista</em></b><small>Maestro Luis · Planos · Puentes · Jardines</small></span>
+      <span class="m-go">Entrar ›</span>
+    </a>
   </section>
 
-  <section class="wrap doors" aria-label="Nuestros negocios">
-    <article class="door d-max" data-tilt="7">
-      <div class="d-art" aria-hidden="true">
-        <div class="glow"></div>
-        <img class="ph a" src="/img/productos/sudadera-urbana.webp" alt="" loading="eager" decoding="async">
-        <img class="ph b" src="/img/productos/netflix.webp" alt="" loading="eager" decoding="async">
-        <span class="chip c1" data-i="shirt"></span><span class="chip c2" data-i="smartphone"></span><span class="chip c3" data-i="play"></span>
-      </div>
-      <a class="d-soc" data-tt="max" href="#"><i data-i="tiktok" data-ic="fill"></i>TikTok</a>
-      <div class="d-body">
-        <span class="d-tag">Ropa · Recargas · Streaming</span>
-        <h2>Math Store</h2>
-        <p>Compra fácil, confirma por WhatsApp y retira en el local o te lo enviamos.</p>
-        <span class="d-go">Entrar a la tienda <b data-i="arrow-right"></b></span>
-      </div>
-      <a class="link" href="/tienda.html"><span class="sr">Entrar a Math Store</span></a>
-    </article>
-
-    <article class="door d-ros" data-tilt="7">
-      <div class="d-art" aria-hidden="true">
-        <img class="ph" src="/img/rosas/foto-01.webp" alt="" loading="eager" decoding="async">
-        <span class="pt" style="left:14%;top:0;animation-delay:-1s"><i data-i="petal"></i></span>
-        <span class="pt" style="left:44%;top:0;animation-delay:-4s;width:16px;height:16px"><i data-i="petal"></i></span>
-        <span class="pt" style="left:70%;top:0;animation-delay:-6.5s;width:26px;height:26px"><i data-i="petal"></i></span>
-        <span class="pt" style="left:86%;top:0;animation-delay:-2.5s;width:14px;height:14px"><i data-i="petal"></i></span>
-      </div>
-      <a class="d-soc" data-tt="rosas" href="#"><i data-i="tiktok" data-ic="fill"></i>TikTok</a>
-      <div class="d-body">
-        <span class="d-tag">Nacional · Exportación</span>
-        <h2>Rosse Cab's</h2>
-        <p>Rosas que cuentan tu historia. Del cultivo en Tupigachi a todo el Ecuador.</p>
-        <span class="d-go">Ver las rosas <b data-i="arrow-right"></b></span>
-      </div>
-      <a class="link" href="/rosas/"><span class="sr">Entrar a Rosse Cab's</span></a>
-    </article>
-
-    <article class="door d-mae" data-tilt="7">
-      <div class="d-art" aria-hidden="true">
-        <div class="grid"></div>
-        <svg class="plano" viewBox="0 0 320 190" role="presentation">
-          <line class="fino" x1="10" y1="150" x2="310" y2="150"/><line class="fino" x1="10" y1="170" x2="310" y2="170"/>
-          <path d="M10 98 H310"/><path d="M10 112 H310"/>
-          <path d="M30 150 C30 112 80 98 120 98"/><path d="M290 150 C290 112 240 98 200 98"/>
-          <path d="M120 98 C140 70 180 70 200 98"/>
-          <line x1="120" y1="98" x2="120" y2="150"/><line x1="160" y1="75" x2="160" y2="98"/><line x1="200" y1="98" x2="200" y2="150"/>
-          <circle cx="160" cy="130" r="14"/>
-          <path class="fino" d="M30 182 H290"/><path class="fino" d="M30 178 V186 M290 178 V186"/>
-          <text x="140" y="181">12.40 m</text>
-        </svg>
-      </div>
-      <div class="d-body">
-        <span class="d-tag">Constructor</span>
-        <h2>Maestro Luis</h2>
-        <p>Planos, puentes, alcantarillas, jardinería y más. Obras con mano de maestro.</p>
-        <span class="d-go">Ver los trabajos <b data-i="arrow-right"></b></span>
-      </div>
-      <a class="link" href="/maestro-luis/"><span class="sr">Entrar a Maestro Luis</span></a>
-    </article>
-  </section>
-
-  <section class="helpbar wrap">
-    <div class="box"><span>¿Dudas? Un solo WhatsApp para los tres negocios:</span><a class="btn btn-wa" data-wa="Hola, quiero hacer una consulta." data-i="whatsapp" data-ic="fill"><span data-tel></span></a></div>
+  <section class="hub-serv rv">
+    <img class="pose hs-char" src="/img/anime/yumi-dorado.webp" alt="" loading="lazy">
+    <div>
+      <h2 class="pow">¿Tienes un <em>negocio</em>?</h2>
+      <p>Hacemos <b>sistemas de ventas</b>, <b>páginas web</b>, <b>automatizaciones</b> y <b>cursos de IA</b>. Como esta página.</p>
+    </div>
+    <a class="btn btn-cyan" href="/tienda.html#/servicios" data-pow="¡VAMOS!">Ver servicios</a>
   </section>
 </main>
 
-<footer class="sf"><div class="wrap">
-  <div class="sf-top"><h2>BHALLEFFORT</h2>
-    <nav class="sf-links" aria-label="Pie"><a href="/tienda.html">Math Store</a><a href="/rosas/">Rosse Cab's</a><a href="/maestro-luis/">Maestro Luis</a><a href="/tienda.html#/legal/terminos">Términos</a><a href="/tienda.html#/legal/privacidad">Privacidad</a></nav>
-  </div>
-  <div class="sf-bot"><span>© 2026 BHALLEFFORT · Pedro Moncayo, Pichincha, Ecuador</span>
-    <span class="dis">Diseñado por <a class="tt" data-tt="diseno" href="#" aria-label="TikTok del diseñador"><i data-i="tiktok" data-ic="fill"></i></a></span></div>
-</div></footer>
+<footer data-bh-pie="BHALLEFFORT"></footer>
 
 <script src="/js/sec-config.js"></script>
 <script src="/js/sec-icons.js"></script>
-<script src="/js/switcher.js"></script>
-<script src="/js/sec.js"></script>
+<script src="/js/bh.js"></script>
+<script src="/js/hub.js"></script>
 </body>
 </html>

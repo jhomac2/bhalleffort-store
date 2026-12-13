@@ -1,11 +1,14 @@
 <!doctype html>
-<html lang="es-EC">
+<html lang="es-EC" data-sec="rosas">
 <head>
 <meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'wasm-unsafe-eval'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self'; connect-src 'self'; media-src 'self' blob: mediastream:; worker-src 'self' blob:; form-action 'self'; base-uri 'self'; object-src 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Rosse Cab's · Rosas de exportación y nacionales · Pedro Moncayo, Ecuador</title>
-<meta name="description" content="Rosse Cab's: rosas que cuentan tu historia. Cultivamos en Tupigachi, Pedro Moncayo. Bonche de 25 rosas nacionales a $2, flor de exportación y envíos a todo el Ecuador. Pide por WhatsApp.">
+<title>Rosse Cab's · Rosas de Tupigachi para Ecuador y el mundo</title>
+<meta name="description" content="Rosse Cab's: rosas que cuentan tu historia. Cultivo propio en Tupigachi, Pedro Moncayo. Bonche de 25 a $2 con envío a todo el Ecuador y exportación a Chile, Perú, Colombia, Rusia y Estados Unidos.">
 <meta name="theme-color" content="#3b0f2e">
+<meta name="color-scheme" content="dark">
 <meta name="robots" content="index,follow,max-image-preview:large">
 <link rel="canonical" href="https://bhalleffort.com/rosas/">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
@@ -14,12 +17,11 @@
 <meta property="og:locale" content="es_EC">
 <meta property="og:url" content="https://bhalleffort.com/rosas/">
 <meta property="og:title" content="Rosse Cab's · Rosas que cuentan tu historia">
-<meta property="og:description" content="Rosas nacionales y de exportación desde Tupigachi, Pedro Moncayo. Envíos a todo el Ecuador.">
+<meta property="og:description" content="Rosas de nuestro cultivo en Tupigachi. $2 el bonche a todo el Ecuador y exportación.">
 <meta property="og:image" content="https://bhalleffort.com/img/rosas/logo.webp">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="preload" href="/fonts/bricolage-latin.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/css/sec.css">
-<link rel="stylesheet" href="/css/switcher.css">
+<link rel="preload" href="/fonts/bangers-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/css/bh.css">
 <link rel="stylesheet" href="/css/rosas.css">
 <script type="application/ld+json">
 { "@context": "https://schema.org", "@type": "LocalBusiness", "name": "Rosse Cab's", "url": "https://bhalleffort.com/rosas/", "image": "https://bhalleffort.com/img/rosas/logo.webp",
@@ -30,141 +32,170 @@
 </head>
 <body class="ros">
 <a class="skip" href="#contenido">Saltar al contenido</a>
-
-
+<canvas class="petalos" id="petalos" aria-hidden="true"></canvas>
 
 <main id="contenido">
-<section class="hero-r">
-  <div class="petals" id="petals" aria-hidden="true"></div>
-  <div class="wrap">
-    <div>
-      <span class="kicker">Tierra de Dios · Tupigachi, Pedro Moncayo</span>
-      <h1>Rosas que cuentan <em>tu historia.</em></h1>
-      <p class="lead">Cultivamos nuestras rosas en Tupigachi y las llevamos a todo el Ecuador. Vendemos flor <b>nacional</b> y de <b>exportación</b>, frescas y bien cuidadas.</p>
-      <div class="cta">
-        <a class="btn btn-main" data-wa="Hola Rosse Cab's, quiero hacer un pedido de rosas." data-i="whatsapp" data-ic="fill">Pedir por WhatsApp</a>
-        <a class="btn btn-ghost" href="#variedades">Ver variedades</a>
-      </div>
-      <div class="badges">
-        <span class="badge" data-i="truck">Envíos a todo el Ecuador</span>
-        <span class="badge" data-i="star">Nacional y exportación</span>
-        <span class="badge" data-i="map-pin">Pedro Moncayo, Pichincha</span>
+<!-- ═══ PORTADA ═══ -->
+<section class="r-hero">
+  <div class="r-hero-in">
+    <div class="r-hero-txt">
+      <img class="r-logo" src="/img/rosas/logo-rosse-cabs.webp" alt="Rosse Cab's" width="700" height="934" data-poder>
+      <h1 class="pow">Rosas que cuentan <em>tu historia</em></h1>
+      <p class="r-sub">Cultivo propio en Tupigachi · Tierra de Dios</p>
+      <div class="r-cta">
+        <a class="btn btn-pink btn-lg" data-wa="Hola Rosse Cab's, quiero hacer un pedido de rosas." data-pow="¡LISTO!"><span data-i="whatsapp" data-ic="fill"></span> Pedir rosas</a>
+        <a class="btn btn-ghost btn-lg" href="#vitrina"><span data-i="hand"></span> Holograma</a>
       </div>
     </div>
-    <div class="deck" id="deck" data-tilt="5" aria-label="Nuestras variedades">
-      <div class="halo" aria-hidden="true"></div>
-      <span class="tag" id="dktag">Variedad: <b>Pink Xpression</b></span>
+    <div class="r-hero-art" aria-hidden="true">
+      <span class="r-halo"></span>
+      <img class="r-flor" id="r-flor" src="/img/rosas/holo/pink-xpression.webp" alt="" width="557" height="787">
+      <span class="r-brillo"></span>
+      <img class="pose r-rin" src="/img/anime/rin.webp" alt="" width="443" height="900" decoding="async">
+    </div>
+  </div>
+  <a class="r-baja" href="#abre" aria-label="Bajar"><span data-i="arrow-up"></span></a>
+</section>
+
+<div class="r-cinta" aria-hidden="true"><div id="r-cinta"></div></div>
+
+<!-- ═══ ROSA QUE SE ABRE AL BAJAR ═══ -->
+<section class="abre" id="abre" aria-label="Nuestra rosa">
+  <div class="abre-pin">
+    <svg class="abre-svg" id="abre-svg" viewBox="-120 -120 240 240" aria-hidden="true">
+      <defs>
+        <radialGradient id="pg1" cx="50%" cy="85%" r="90%"><stop offset="0" stop-color="#7a0634"/><stop offset=".55" stop-color="#e3195f"/><stop offset="1" stop-color="#ff8db5"/></radialGradient>
+        <radialGradient id="pg2" cx="50%" cy="85%" r="90%"><stop offset="0" stop-color="#5c0327"/><stop offset=".6" stop-color="#c8104f"/><stop offset="1" stop-color="#ff5c93"/></radialGradient>
+        <radialGradient id="pg3" cx="50%" cy="80%" r="90%"><stop offset="0" stop-color="#4a021f"/><stop offset=".7" stop-color="#a30b41"/><stop offset="1" stop-color="#ff3d7f"/></radialGradient>
+        <radialGradient id="glw"><stop offset="0" stop-color="#ff7ab0" stop-opacity=".6"/><stop offset="1" stop-color="#ff7ab0" stop-opacity="0"/></radialGradient>
+      </defs>
+      <circle r="118" fill="url(#glw)" id="abre-glow"/>
+      <g id="abre-flor"></g>
+    </svg>
+    <div class="abre-txt">
+      <p class="pow" data-d="0.15">Cultivada en <em>Tupigachi</em></p>
+      <p class="pow" data-d="0.45">Cortada <em>a mano</em></p>
+      <p class="pow" data-d="0.75">Lista para <em>tu historia</em></p>
     </div>
   </div>
 </section>
 
-<div class="marq" aria-hidden="true"><div class="tr" id="marq"></div></div>
-
-<section class="facts sec" style="padding-block:clamp(34px,5vw,60px) 0" aria-label="Datos">
+<!-- ═══ VARIEDADES ═══ -->
+<section class="r-sec" id="variedades">
   <div class="wrap">
-    <div class="fact"><b>$2</b><span>bonche de 25 · nacional</span></div>
-    <div class="fact"><b>6</b><span>variedades</span></div>
-    <div class="fact"><b>Todo</b><span>el Ecuador, con envío</span></div>
-    <div class="fact"><b>Export.</b><span>cotiza por WhatsApp</span></div>
-  </div>
-</section>
-
-<section class="sec vars" id="variedades">
-  <div class="wrap">
-    <span class="kicker">Nuestras variedades</span>
-    <h2 class="t rv">Elige tu rosa</h2>
-    <p class="lead rv">Seis variedades de nuestro cultivo. Escoge si la quieres para el mercado nacional o para exportación.</p>
-    <div class="seg" id="seg" data-v="nac" role="group" aria-label="Tipo de venta">
-      <i aria-hidden="true"></i>
-      <button type="button" data-v="nac" aria-pressed="true">Nacional</button>
-      <button type="button" data-v="exp" aria-pressed="false">Exportación</button>
-    </div>
+    <h2 class="pow r-t rv">Nuestras <em>variedades</em></h2>
+    <p class="r-hint rv"><span data-i="hand"></span> Toca una rosa para darle la vuelta</p>
     <div class="vgrid" id="vgrid"></div>
-    <p class="vnote rv" data-i="info"><span>El precio de $2 es por <b>bonche de 25 rosas</b> en venta nacional. La flor de exportación se cotiza según variedad y cantidad.</span></p>
   </div>
 </section>
 
-<section class="sec how">
+<!-- ═══ PRECIOS ═══ -->
+<section class="r-sec" id="precios">
   <div class="wrap">
-    <span class="kicker">¿Cómo vendemos?</span>
-    <h2 class="t rv">Nacional o exportación</h2>
-    <div class="cols">
-      <article class="pcard nac rv">
-        <span class="ico" data-i="flower-2"></span>
-        <h3>Mercado nacional</h3>
-        <div class="big-p">$2 <small>/ bonche de 25</small></div>
-        <ul><li data-i="check">Envíos a todo el Ecuador</li><li data-i="check">Elige tu variedad favorita</li><li data-i="check">Pedido y pago coordinados por WhatsApp</li></ul>
-        <a class="btn btn-main" data-wa="Hola Rosse Cab's, quiero rosas para el mercado nacional (bonche de 25 a $2)." data-i="whatsapp" data-ic="fill">Pedir nacional</a>
+    <h2 class="pow r-t rv">Precios y <em>envíos</em></h2>
+    <div class="precios">
+      <article class="pz pz-nac rv" data-tilt="6">
+        <img class="pz-camion" src="/img/anime/envio-camion.webp" alt="" aria-hidden="true" loading="lazy" width="900" height="506"><img class="pose pz-pose" src="/img/anime/rin-bonche.webp" alt="" aria-hidden="true" loading="lazy">
+        <h3 class="pow">Nacional</h3>
+        <p class="pz-p"><b class="pow">$2</b><span>el bonche de 25 rosas</span></p>
+        <p class="pz-d">Enviamos a todo el Ecuador.</p>
+        <a class="btn btn-pink" data-wa="Hola Rosse Cab's, quiero rosas nacionales (bonche de 25 a $2)." data-pow="¡PEDIDO!"><span data-i="whatsapp" data-ic="fill"></span> Pedir nacional</a>
       </article>
-      <article class="pcard exp rv" style="--i:1">
-        <span class="ico" data-i="globe"></span>
-        <h3>Exportación</h3>
-        <div class="big-p" style="font-size:clamp(2rem,1.4rem+3vw,3.2rem)">Cotiza <small>según tu pedido</small></div>
-        <ul><li data-i="check">Flor de exportación, variedades premium</li><li data-i="check">Cuéntanos variedad, cantidad y destino</li><li data-i="check">Te respondemos con la cotización</li></ul>
-        <a class="btn btn-ghost" data-wa="Hola Rosse Cab's, quiero cotizar flor de exportación." data-i="whatsapp" data-ic="fill">Cotizar exportación</a>
+      <article class="pz pz-exp rv" data-tilt="6" style="--i:1">
+        <img class="pose pz-pose pz-pose-exp" src="/img/anime/rin-avion.webp" alt="" aria-hidden="true" loading="lazy"><span class="pz-ic" data-i="plane"></span>
+        <h3 class="pow">Exportación</h3>
+        <svg class="mapa" id="mapa" viewBox="180 60 500 320" role="img" aria-label="Exportamos desde Ecuador a Colombia, Perú, Chile, Estados Unidos y Rusia"></svg>
+        <ul class="paises" id="paises"></ul>
+        <a class="btn btn-gold" data-wa="Hola Rosse Cab's, quiero cotizar rosas de exportación. Destino: " data-pow="¡COTIZA!"><span data-i="whatsapp" data-ic="fill"></span> Cotizar exportación</a>
       </article>
     </div>
   </div>
 </section>
 
-<section class="sec gal" id="galeria">
+<!-- ═══ VITRINA HOLOGRÁFICA ═══ -->
+<section class="r-sec vitrina" id="vitrina">
   <div class="wrap">
-    <div class="head">
-      <div><span class="kicker">Del cultivo a tus manos</span><h2 class="t rv">Así trabajamos</h2></div>
-      <div class="filt" id="filt" role="group" aria-label="Filtrar fotos">
-        <button type="button" data-f="todas" aria-pressed="true">Todas</button>
-        <button type="button" data-f="flores" aria-pressed="false">Las rosas</button>
-        <button type="button" data-f="cultivo" aria-pressed="false">El cultivo</button>
-        <button type="button" data-f="equipo" aria-pressed="false">Nuestro equipo</button>
+    <div class="vt-head">
+      <span class="vt-ch" id="vt-ch" aria-hidden="true"></span>
+      <div>
+        <h2 class="pow r-t">Vitrina <em>holográfica</em></h2>
+        <p class="vt-sub">Mueve la rosa con tu mano, como en el futuro.</p>
       </div>
     </div>
-    <div class="masonry" id="masonry"></div>
-  </div>
-</section>
-
-<section class="sec how" style="padding-top:0">
-  <div class="wrap">
-    <span class="kicker">Pedir es fácil</span>
-    <h2 class="t rv">Tres pasos</h2>
-    <div class="steps">
-      <div class="step rv"><h3>Elige tu variedad</h3><p>Mira las rosas y escoge la que más te guste.</p></div>
-      <div class="step rv" style="--i:1"><h3>Escríbenos</h3><p>Toca el botón de WhatsApp y dinos qué cantidad necesitas.</p></div>
-      <div class="step rv" style="--i:2"><h3>Coordinamos el envío</h3><p>Acordamos el pago y te las enviamos a donde estés en el Ecuador.</p></div>
-    </div>
-  </div>
-</section>
-
-<section class="sec where">
-  <div class="wrap box">
-    <div>
-      <span class="kicker">Dónde estamos</span>
-      <h2 class="t">Desde Tupigachi para el mundo</h2>
-      <p class="pin" data-i="map-pin"><span>Tupigachi, Pedro Moncayo<br>Pichincha, Ecuador</span></p>
-      <div class="cta">
-        <a class="btn btn-main" data-wa="Hola Rosse Cab's, quiero hacer un pedido de rosas." data-i="whatsapp" data-ic="fill">Escríbenos: <span data-tel></span></a>
-        <a class="btn btn-ghost" data-tt="rosas" href="#" data-i="tiktok" data-ic="fill">@rossecabs</a>
+    <div class="holo" id="holo">
+      <div class="holo-escena" id="holo-escena">
+        <div class="holo-rejilla" aria-hidden="true"></div>
+        <div class="holo-obj" id="holo-obj">
+          <img class="holo-img h-r" src="/img/rosas/holo/pink-xpression.webp" alt="" aria-hidden="true">
+          <img class="holo-img h-c" src="/img/rosas/holo/pink-xpression.webp" alt="" aria-hidden="true">
+          <img class="holo-img h-main" id="holo-img" src="/img/rosas/holo/pink-xpression.webp" alt="Rosa Pink Xpression en holograma">
+          <span class="holo-scan" aria-hidden="true"></span>
+        </div>
+        <div class="holo-base" aria-hidden="true"><i></i><i></i><i></i></div>
+        <canvas class="holo-part" id="holo-part" aria-hidden="true"></canvas>
+        <p class="holo-nombre pow" id="holo-nombre">Pink Xpression</p>
+        <div class="holo-gesto" id="holo-gesto" aria-live="polite"></div>
+        <div class="holo-cam" id="holo-cam" hidden><video id="holo-video" playsinline muted></video><canvas id="holo-mano"></canvas><span class="rec"><i></i> Solo en tu equipo</span></div>
+        <a class="btn btn-wa holo-pedir" id="holo-pedir" hidden><span data-i="whatsapp" data-ic="fill"></span> Pedir esta rosa</a>
+        <button class="holo-flecha f-izq" type="button" data-holo="prev" aria-label="Rosa anterior"><span data-i="arrow-up"></span></button>
+        <button class="holo-flecha f-der" type="button" data-holo="next" aria-label="Rosa siguiente"><span data-i="arrow-up"></span></button>
+      </div>
+      <div class="holo-panel">
+        <button class="btn btn-pink btn-lg" type="button" id="holo-on" data-pow="¡MAGIA!"><span data-i="camera"></span> Controla la rosa con tu mano</button>
+        <button class="btn btn-ghost" type="button" id="holo-off" hidden><span data-i="camera-off"></span> Apagar cámara</button>
+        <p class="holo-estado" id="holo-estado" role="status">Sin cámara: gira la rosa con el dedo o el mouse.</p>
+        <p class="holo-priv"><span data-i="lock"></span> La cámara funciona solo en tu equipo. No grabamos ni enviamos nada. Se apaga sola al salir de aquí.</p>
+        <details class="holo-ayuda">
+          <summary>¿Qué gestos uso?</summary>
+          <ul>
+            <li><b>Mano abierta:</b> muévela para girar la rosa.</li>
+            <li><b>Pinza</b> (pulgar e índice): ábrela o ciérrala para acercar.</li>
+            <li><b>Puño:</b> congela la rosa.</li>
+            <li><b>Desliza</b> la mano abierta a un lado: otra variedad.</li>
+            <li><b>Pulgar arriba:</b> aparece el botón para pedirla.</li>
+            <li>Sin cámara: arrastra con el dedo, pellizca o usa la rueda para acercar, y las flechas para cambiar.</li>
+          </ul>
+        </details>
       </div>
     </div>
-    <div class="logo-b" data-tilt="8"><img src="/img/rosas/logo.webp" alt="Rosse Cab's · Roses that tell your story · Tierra de Dios" loading="lazy" width="700" height="934"></div>
+    <div class="expo rv">
+      <span data-i="sparkles"></span>
+      <div><h3 class="pow">¿Quieres esta vista para tus <em>expoferias</em>?</h3><p>Llevamos el holograma a tu stand.</p></div>
+      <a class="btn btn-cyan" data-wa="Hola, quiero la vitrina holográfica para mi expoferia." data-pow="¡HABLEMOS!">Contáctanos</a>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ ALIADO ═══ -->
+<section class="r-sec" id="aliados">
+  <div class="wrap">
+    <h2 class="pow r-t rv">Nuestros <em>aliados</em></h2>
+    <article class="aliado rv" data-tilt="6">
+      <img src="/img/rosas/aliado-aly-sisarina.webp" alt="Logo de Aly Sisarina Roses" width="520" height="517" loading="lazy">
+      <div>
+        <h3 class="pow">Aly Sisarina <em>Roses</em></h3>
+        <p>of Cabascango</p>
+        <a class="btn btn-sm aliado-tt" data-tt="alysisarina" href="#"><span data-i="tiktok" data-ic="fill"></span> @alisisarinaroses</a>
+      </div>
+    </article>
+  </div>
+</section>
+
+<!-- ═══ GALERÍA ═══ -->
+<section class="r-sec" id="galeria">
+  <div class="wrap">
+    <h2 class="pow r-t rv">Del cultivo <em>a tus manos</em></h2>
+    <div class="gal" id="gal"></div>
   </div>
 </section>
 </main>
 
-<footer class="sf"><div class="wrap">
-  <div class="sf-top"><h2>Rosse Cab's</h2>
-    <nav class="sf-links" aria-label="Pie"><a href="/">BHALLEFFORT</a><a href="/tienda.html">Math Store</a><a href="/maestro-luis/">Maestro Luis</a><a data-tt="rosas" href="#">TikTok</a></nav>
-  </div>
-  <div class="sf-bot"><span>© 2026 Rosse Cab's · Parte de BHALLEFFORT · Pedro Moncayo, Ecuador</span>
-    <span class="dis">Diseñado por <a class="tt" data-tt="diseno" href="#" aria-label="TikTok del diseñador"><i data-i="tiktok" data-ic="fill"></i></a></span></div>
-</div></footer>
-
-<a class="fab" data-wa="Hola Rosse Cab's, quiero información de las rosas." aria-label="Escribir por WhatsApp" data-i="whatsapp" data-ic="fill"><span>WhatsApp</span></a>
-<div class="bar-m"><a class="btn btn-ghost" data-tel-link href="#variedades">Variedades</a><a class="btn btn-wa" data-wa="Hola Rosse Cab's, quiero hacer un pedido de rosas." data-i="whatsapp" data-ic="fill">Pedir por WhatsApp</a></div>
+<footer data-bh-pie="Rosse Cab's"></footer>
+<dialog class="lb" id="lb" aria-label="Foto ampliada"><img id="lb-img" alt=""><button type="button" class="lb-x" aria-label="Cerrar"><span data-i="x"></span></button></dialog>
 
 <script src="/js/sec-config.js"></script>
 <script src="/js/sec-icons.js"></script>
-<script src="/js/switcher.js"></script>
-<script src="/js/sec.js"></script>
+<script src="/js/bh.js"></script>
 <script src="/js/rosas.js"></script>
 </body>
 </html>

@@ -1,11 +1,46 @@
 [
   {
-    "id": "R001",
-    "cat": "ropa",
-    "sub": "hombre",
-    "nombre": "Sudadera urbana",
-    "descripcion": "Color: crema y verde",
-    "precio": 18.0,
+    "id": "IMP01",
+    "cat": "importados",
+    "nombre": "Audífonos inalámbricos Pro",
+    "descripcion": "Bluetooth 5.3, estuche de carga y hasta 30 horas de batería. (Producto de ejemplo)",
+    "precio": 18,
+    "precio_antes": 25,
+    "oferta": true,
+    "promo_hasta": null,
+    "estado": "nuevo",
+    "nuevo": true,
+    "agotado": false,
+    "visible": true,
+    "imagenes": [
+      "img/productos/demo-audifonos.webp"
+    ],
+    "sub": "tecnologia"
+  },
+  {
+    "id": "IMP02",
+    "cat": "importados",
+    "nombre": "Reloj inteligente Fit",
+    "descripcion": "Mide pasos, ritmo cardíaco y te avisa de mensajes. (Producto de ejemplo)",
+    "precio": 22,
+    "precio_antes": null,
+    "oferta": false,
+    "promo_hasta": null,
+    "estado": "nuevo",
+    "nuevo": true,
+    "agotado": false,
+    "visible": true,
+    "imagenes": [
+      "img/productos/demo-reloj.webp"
+    ],
+    "sub": "tecnologia"
+  },
+  {
+    "id": "IMP03",
+    "cat": "importados",
+    "nombre": "Lámpara luna 3D",
+    "descripcion": "Luz cálida con 16 colores y control remoto. Ideal para regalar. (Producto de ejemplo)",
+    "precio": 15,
     "precio_antes": null,
     "oferta": false,
     "promo_hasta": null,
@@ -14,21 +49,231 @@
     "agotado": false,
     "visible": true,
     "imagenes": [
-      "img/productos/sudadera-urbana.webp",
-      "img/productos/sudadera-urbana-espalda.webp"
+      "img/productos/demo-lampara.webp"
     ],
-    "tallas": [
-      "M",
-      "L"
+    "sub": "hogar"
+  },
+  {
+    "id": "IMP04",
+    "cat": "importados",
+    "nombre": "Mini proyector portátil",
+    "descripcion": "Mira películas en grande en tu pared. Se conecta al celular. (Producto de ejemplo)",
+    "precio": 45,
+    "precio_antes": 60,
+    "oferta": true,
+    "promo_hasta": null,
+    "estado": "nuevo",
+    "nuevo": false,
+    "agotado": false,
+    "visible": true,
+    "imagenes": [
+      "img/productos/demo-proyector.webp"
+    ],
+    "sub": "tecnologia"
+  },
+  {
+    "id": "IMP05",
+    "cat": "importados",
+    "nombre": "Cargador portátil 10 000 mAh",
+    "descripcion": "Carga rápida para dos celulares a la vez. (Producto de ejemplo)",
+    "precio": 14,
+    "precio_antes": null,
+    "oferta": false,
+    "promo_hasta": null,
+    "estado": "nuevo",
+    "nuevo": false,
+    "agotado": false,
+    "visible": true,
+    "imagenes": [
+      "img/productos/demo-powerbank.webp"
+    ],
+    "sub": "accesorios"
+  },
+  {
+    "id": "IMP06",
+    "cat": "importados",
+    "nombre": "Kit de skincare coreano",
+    "descripcion": "Limpiador, tónico y crema hidratante. (Producto de ejemplo)",
+    "precio": 20,
+    "precio_antes": null,
+    "oferta": false,
+    "promo_hasta": null,
+    "estado": "nuevo",
+    "nuevo": true,
+    "agotado": false,
+    "visible": true,
+    "imagenes": [
+      "img/productos/demo-skincare.webp"
+    ],
+    "sub": "belleza"
+  },
+  {
+    "id": "IMP07",
+    "cat": "importados",
+    "nombre": "Tira LED RGB 5 m",
+    "descripcion": "Cambia de color con app o control. Decora tu cuarto gamer. (Producto de ejemplo)",
+    "precio": 12,
+    "precio_antes": null,
+    "oferta": false,
+    "promo_hasta": null,
+    "estado": "nuevo",
+    "nuevo": false,
+    "agotado": false,
+    "visible": true,
+    "imagenes": [
+      "img/productos/demo-led.webp"
+    ],
+    "sub": "hogar"
+  },
+  {
+    "id": "IMP08",
+    "cat": "importados",
+    "nombre": "Soporte de celular para auto",
+    "descripcion": "Sujeción magnética y giro de 360°. (Producto de ejemplo)",
+    "precio": 8,
+    "precio_antes": null,
+    "oferta": false,
+    "promo_hasta": null,
+    "estado": "nuevo",
+    "nuevo": false,
+    "agotado": false,
+    "visible": true,
+    "imagenes": [
+      "img/productos/demo-soporte.webp"
+    ],
+    "sub": "accesorios"
+  },
+  {
+    "id": "XL01",
+    "cat": "excel",
+    "nombre": "Plantilla de inventario",
+    "descripcion": "Controla entradas, salidas y stock de tu negocio en un solo archivo. (Producto de ejemplo)",
+    "precio": 5,
+    "precio_antes": null,
+    "oferta": false,
+    "promo_hasta": null,
+    "estado": "nuevo",
+    "nuevo": true,
+    "agotado": false,
+    "visible": true,
+    "imagenes": [
+      "img/productos/demo-xl-inventario.webp"
+    ],
+    "sub": "plantillas"
+  },
+  {
+    "id": "XL02",
+    "cat": "excel",
+    "nombre": "Control de ventas diarias",
+    "descripcion": "Registra cada venta y mira tus ganancias del día y del mes. (Producto de ejemplo)",
+    "precio": 5,
+    "precio_antes": null,
+    "oferta": false,
+    "promo_hasta": null,
+    "estado": "nuevo",
+    "nuevo": false,
+    "agotado": false,
+    "visible": true,
+    "imagenes": [
+      "img/productos/demo-xl-ventas.webp"
+    ],
+    "sub": "plantillas"
+  },
+  {
+    "id": "XL03",
+    "cat": "excel",
+    "nombre": "Presupuesto familiar",
+    "descripcion": "Organiza tus gastos e ingresos con gráficos automáticos. (Producto de ejemplo)",
+    "precio": 3,
+    "precio_antes": null,
+    "oferta": false,
+    "promo_hasta": null,
+    "estado": "nuevo",
+    "nuevo": false,
+    "agotado": false,
+    "visible": true,
+    "imagenes": [
+      "img/productos/demo-xl-presupuesto.webp"
+    ],
+    "sub": "plantillas"
+  },
+  {
+    "id": "XL04",
+    "cat": "excel",
+    "nombre": "Curso Excel desde cero",
+    "descripcion": "Aprende fórmulas, tablas y gráficos paso a paso. (Producto de ejemplo)",
+    "precio": 10,
+    "precio_antes": 15,
+    "oferta": true,
+    "promo_hasta": null,
+    "estado": "nuevo",
+    "nuevo": true,
+    "agotado": false,
+    "visible": true,
+    "imagenes": [
+      "img/productos/demo-curso-excel.webp"
+    ],
+    "sub": "cursos"
+  },
+  {
+    "id": "XL05",
+    "cat": "excel",
+    "nombre": "Curso de IA para tu negocio",
+    "descripcion": "Usa la inteligencia artificial para vender más y ahorrar tiempo. (Producto de ejemplo)",
+    "precio": 12,
+    "precio_antes": null,
+    "oferta": false,
+    "promo_hasta": null,
+    "estado": "nuevo",
+    "nuevo": true,
+    "agotado": false,
+    "visible": true,
+    "imagenes": [
+      "img/productos/demo-curso-ia.webp"
+    ],
+    "sub": "cursos"
+  },
+  {
+    "id": "XL06",
+    "cat": "excel",
+    "nombre": "Curso de tablas dinámicas",
+    "descripcion": "Analiza miles de datos en minutos. (Producto de ejemplo)",
+    "precio": 8,
+    "precio_antes": null,
+    "oferta": false,
+    "promo_hasta": null,
+    "estado": "nuevo",
+    "nuevo": false,
+    "agotado": false,
+    "visible": true,
+    "imagenes": [
+      "img/productos/demo-curso-tablas.webp"
+    ],
+    "sub": "cursos"
+  },
+  {
+    "id": "VAR01",
+    "cat": "varios",
+    "nombre": "Termo acero 1 litro",
+    "descripcion": "Mantiene frío o caliente por 12 horas. (Producto de ejemplo)",
+    "precio": 10,
+    "precio_antes": null,
+    "oferta": false,
+    "promo_hasta": null,
+    "estado": "nuevo",
+    "nuevo": true,
+    "agotado": false,
+    "visible": true,
+    "imagenes": [
+      "img/productos/demo-termo.webp"
     ]
   },
   {
-    "id": "R002",
-    "cat": "ropa",
-    "sub": "hombre",
-    "nombre": "Chompa deportiva",
-    "descripcion": "Color: negro, azul noche y gris",
-    "precio": 10.0,
+    "id": "VAR02",
+    "cat": "varios",
+    "nombre": "Peluche gigante",
+    "descripcion": "Suave y abrazable, perfecto para regalar. (Producto de ejemplo)",
+    "precio": 16,
     "precio_antes": null,
     "oferta": false,
     "promo_hasta": null,
@@ -37,381 +282,12 @@
     "agotado": false,
     "visible": true,
     "imagenes": [
-      "img/productos/chompa-deportiva.webp",
-      "img/productos/chompa-deportiva-espalda.webp"
-    ],
-    "tallas": [
-      "M",
-      "L"
-    ]
-  },
-  {
-    "id": "R003",
-    "cat": "ropa",
-    "sub": "hombre",
-    "nombre": "Buzo Columbia",
-    "descripcion": "Único color en stock",
-    "precio": 18.0,
-    "precio_antes": null,
-    "oferta": false,
-    "promo_hasta": null,
-    "estado": "nuevo",
-    "nuevo": false,
-    "agotado": false,
-    "visible": true,
-    "imagenes": [
-      "img/productos/buzo-columbia.webp",
-      "img/productos/buzo-columbia-espalda.webp"
-    ],
-    "tallas": [
-      "M"
-    ]
-  },
-  {
-    "id": "R004",
-    "cat": "ropa",
-    "sub": "hombre",
-    "nombre": "Chompa impermeable",
-    "descripcion": "Único color en stock",
-    "precio": 22.0,
-    "precio_antes": null,
-    "oferta": false,
-    "promo_hasta": null,
-    "estado": "nuevo",
-    "nuevo": false,
-    "agotado": false,
-    "visible": true,
-    "imagenes": [
-      "img/productos/chompa-impermeable.webp",
-      "img/productos/chompa-impermeable-espalda.webp"
-    ],
-    "tallas": [
-      "M"
-    ]
-  },
-  {
-    "id": "R005",
-    "cat": "ropa",
-    "sub": "hombre",
-    "nombre": "Hoodie Urbano",
-    "descripcion": "Único color en stock",
-    "precio": 10.0,
-    "precio_antes": null,
-    "oferta": false,
-    "promo_hasta": null,
-    "estado": "nuevo",
-    "nuevo": false,
-    "agotado": false,
-    "visible": true,
-    "imagenes": [
-      "img/productos/hoodie-urbano.webp",
-      "img/productos/hoodie-urbano-espalda.webp"
-    ],
-    "tallas": [
-      "M",
-      "L"
-    ]
-  },
-  {
-    "id": "R006",
-    "cat": "ropa",
-    "sub": "ninos",
-    "nombre": "Tejido de lana",
-    "descripcion": "Único",
-    "precio": 13.0,
-    "precio_antes": null,
-    "oferta": false,
-    "promo_hasta": null,
-    "estado": "nuevo",
-    "nuevo": false,
-    "agotado": false,
-    "visible": true,
-    "imagenes": [
-      "img/productos/tejido-de-lana.webp",
-      "img/productos/tejido-de-lana-espalda.webp"
-    ],
-    "tallas": [
-      "Única"
-    ]
-  },
-  {
-    "id": "C007",
-    "cat": "ropa",
-    "sub": "varios",
-    "grupo": "Calzado",
-    "para": "Mujer",
-    "nombre": "Deportivos Puma (dos diseños)",
-    "descripcion": "Dos diseños",
-    "precio": 18.0,
-    "precio_antes": null,
-    "oferta": false,
-    "promo_hasta": null,
-    "estado": "nuevo",
-    "nuevo": false,
-    "agotado": false,
-    "visible": true,
-    "imagenes": [
-      "img/productos/deportivos-pume.webp",
-      "img/productos/deportivos-pume-espalda.webp"
-    ],
-    "tallas": [
-      "38",
-      "39",
-      "40",
-      "41",
-      "42"
-    ]
-  },
-  {
-    "id": "C008",
-    "cat": "ropa",
-    "sub": "varios",
-    "grupo": "Calzado",
-    "para": "Hombre",
-    "nombre": "Deportivo y casual",
-    "descripcion": "Color azul, gris claro y oscuro",
-    "precio": 18.0,
-    "precio_antes": null,
-    "oferta": false,
-    "promo_hasta": null,
-    "estado": "nuevo",
-    "nuevo": false,
-    "agotado": false,
-    "visible": true,
-    "imagenes": [
-      "img/productos/deportivo-y-casual.webp",
-      "img/productos/deportivo-y-casual-espalda.webp"
-    ],
-    "tallas": [
-      "36",
-      "37",
-      "38",
-      "39",
-      "40",
-      "41",
-      "42"
-    ]
-  },
-  {
-    "id": "C009",
-    "cat": "ropa",
-    "sub": "varios",
-    "grupo": "Calzado",
-    "para": "Hombre",
-    "nombre": "Urbanos Levis",
-    "descripcion": "Color azul, café y negro",
-    "precio": 18.0,
-    "precio_antes": null,
-    "oferta": false,
-    "promo_hasta": null,
-    "estado": "nuevo",
-    "nuevo": false,
-    "agotado": false,
-    "visible": true,
-    "imagenes": [
-      "img/productos/urbanos-levis.webp",
-      "img/productos/urbanos-levis-espalda.webp"
-    ],
-    "tallas": [
-      "36",
-      "37",
-      "38",
-      "39",
-      "40",
-      "41",
-      "42"
-    ]
-  },
-  {
-    "id": "C010",
-    "cat": "ropa",
-    "sub": "varios",
-    "grupo": "Calzado",
-    "para": "Mujer",
-    "nombre": "Tacos botines",
-    "descripcion": "Color negro, café y blanco",
-    "precio": 18.0,
-    "precio_antes": null,
-    "oferta": false,
-    "promo_hasta": null,
-    "estado": "nuevo",
-    "nuevo": false,
-    "agotado": false,
-    "visible": true,
-    "imagenes": [
-      "img/productos/tacos-botines.webp",
-      "img/productos/tacos-botines-espalda.webp"
-    ],
-    "tallas": [
-      "32",
-      "33",
-      "34",
-      "35",
-      "36",
-      "37"
-    ]
-  },
-  {
-    "id": "C011",
-    "cat": "ropa",
-    "sub": "varios",
-    "grupo": "Calzado",
-    "para": "Mujer",
-    "nombre": "Deportivos altos",
-    "descripcion": "Color azul, café y negro",
-    "precio": 18.0,
-    "precio_antes": null,
-    "oferta": false,
-    "promo_hasta": null,
-    "estado": "nuevo",
-    "nuevo": false,
-    "agotado": false,
-    "visible": true,
-    "imagenes": [
-      "img/productos/deportivos-altos.webp",
-      "img/productos/deportivos-altos-espalda.webp"
-    ],
-    "tallas": [
-      "32",
-      "33",
-      "34",
-      "35",
-      "36",
-      "37",
-      "38"
-    ]
-  },
-  {
-    "id": "C012",
-    "cat": "ropa",
-    "sub": "varios",
-    "grupo": "Calzado",
-    "para": "Hombre",
-    "nombre": "Deportivos running",
-    "descripcion": "Color verde, blanco y azul",
-    "precio": 18.0,
-    "precio_antes": null,
-    "oferta": false,
-    "promo_hasta": null,
-    "estado": "nuevo",
-    "nuevo": false,
-    "agotado": false,
-    "visible": true,
-    "imagenes": [
-      "img/productos/deportivos-running.webp",
-      "img/productos/deportivos-running-espalda.webp"
-    ],
-    "tallas": [
-      "37",
-      "38",
-      "39",
-      "40",
-      "41",
-      "42"
-    ]
-  },
-  {
-    "id": "C013",
-    "cat": "ropa",
-    "sub": "varios",
-    "grupo": "Calzado",
-    "para": "Niños",
-    "nombre": "Deportivos de niños",
-    "descripcion": "Color rojo, blanco, celeste y negro",
-    "precio": 18.0,
-    "precio_antes": null,
-    "oferta": false,
-    "promo_hasta": null,
-    "estado": "nuevo",
-    "nuevo": false,
-    "agotado": false,
-    "visible": true,
-    "imagenes": [
-      "img/productos/deportivos-de-ninos.webp",
-      "img/productos/deportivos-de-ninos-espalda.webp"
-    ],
-    "tallas": [
-      "22",
-      "23",
-      "24",
-      "25",
-      "26",
-      "27",
-      "28",
-      "29",
-      "30",
-      "31",
-      "32"
-    ]
-  },
-  {
-    "id": "C014",
-    "cat": "ropa",
-    "sub": "varios",
-    "grupo": "Calzado",
-    "para": "Niños",
-    "nombre": "Urbanos de niños",
-    "descripcion": "Color rojo, azul, café y plomo",
-    "precio": 18.0,
-    "precio_antes": null,
-    "oferta": false,
-    "promo_hasta": null,
-    "estado": "nuevo",
-    "nuevo": false,
-    "agotado": false,
-    "visible": true,
-    "imagenes": [
-      "img/productos/urbanos-de-ninos.webp",
-      "img/productos/urbanos-de-ninos-espalda.webp"
-    ],
-    "tallas": [
-      "22",
-      "23",
-      "24",
-      "25",
-      "26",
-      "27",
-      "28",
-      "29",
-      "30",
-      "31",
-      "32"
-    ]
-  },
-  {
-    "id": "C015",
-    "cat": "ropa",
-    "sub": "varios",
-    "grupo": "Calzado",
-    "para": "Hombre",
-    "nombre": "Casual y urbano",
-    "descripcion": "Color único",
-    "precio": 18.0,
-    "precio_antes": null,
-    "oferta": false,
-    "promo_hasta": null,
-    "estado": "nuevo",
-    "nuevo": false,
-    "agotado": false,
-    "visible": true,
-    "imagenes": [
-      "img/productos/casual-y-urbano.webp",
-      "img/productos/casual-y-urbano-espalda.webp"
-    ],
-    "tallas": [
-      "37",
-      "38",
-      "39",
-      "40",
-      "41",
-      "42"
+      "img/productos/demo-peluche.webp"
     ]
   },
   {
     "id": "R017",
-    "cat": "ropa",
-    "sub": "varios",
-    "grupo": "Otros",
+    "cat": "varios",
     "nombre": "Mesa organizadora",
     "descripcion": "Mesa organizadora - Producto usado-nuevo con garantía",
     "precio": 90.0,
@@ -429,9 +305,7 @@
   },
   {
     "id": "R018",
-    "cat": "ropa",
-    "sub": "varios",
-    "grupo": "Otros",
+    "cat": "varios",
     "nombre": "Sanduchera",
     "descripcion": "Producto usado-nuevo con garantía",
     "precio": 20.0,
@@ -449,9 +323,7 @@
   },
   {
     "id": "V019",
-    "cat": "ropa",
-    "sub": "varios",
-    "grupo": "Mochilas",
+    "cat": "varios",
     "nombre": "Mochila verde",
     "descripcion": "Mochila táctica de 45 litros; Color verde-negro y caqui",
     "precio": 25.0,
@@ -469,9 +341,7 @@
   },
   {
     "id": "V020",
-    "cat": "ropa",
-    "sub": "varios",
-    "grupo": "Mochilas",
+    "cat": "varios",
     "nombre": "Mochila caqui",
     "descripcion": "Mochila táctica de 45 litros; Color verde-negro y caqui",
     "precio": 25.0,
@@ -485,663 +355,6 @@
     "imagenes": [
       "img/productos/mochila-caqui.webp",
       "img/productos/mochila-caqui-espalda.webp"
-    ]
-  },
-  {
-    "id": "R021",
-    "cat": "ropa",
-    "sub": "hombre",
-    "nombre": "Saco Nike",
-    "descripcion": "Color: rojo, negro",
-    "precio": 12.0,
-    "precio_antes": null,
-    "oferta": false,
-    "promo_hasta": null,
-    "estado": "nuevo",
-    "nuevo": false,
-    "agotado": false,
-    "visible": true,
-    "imagenes": [
-      "img/productos/saco-nike.webp",
-      "img/productos/saco-nike-espalda.webp"
-    ],
-    "tallas": [
-      "M",
-      "L"
-    ]
-  },
-  {
-    "id": "R022",
-    "cat": "ropa",
-    "sub": "hombre",
-    "nombre": "Chompa estilo Nike",
-    "descripcion": "",
-    "precio": 17.0,
-    "precio_antes": null,
-    "oferta": false,
-    "promo_hasta": null,
-    "estado": "nuevo",
-    "nuevo": false,
-    "agotado": false,
-    "visible": true,
-    "imagenes": [
-      "img/productos/chompa-estilo-nike.webp",
-      "img/productos/chompa-estilo-nike-espalda.webp"
-    ],
-    "tallas": [
-      "M",
-      "L"
-    ]
-  },
-  {
-    "id": "P023",
-    "cat": "ropa",
-    "sub": "varios",
-    "grupo": "Conjuntos",
-    "para": "Mujer",
-    "nombre": "Conjunto M1",
-    "descripcion": "Chompa tejida + Jean y opcional + Deportivos $15",
-    "precio": 22.0,
-    "precio_antes": 26.4,
-    "oferta": true,
-    "promo_hasta": null,
-    "estado": "nuevo",
-    "nuevo": false,
-    "agotado": false,
-    "visible": true,
-    "imagenes": [
-      "img/productos/conjunto-m1.webp",
-      "img/productos/conjunto-m1-espalda.webp"
-    ],
-    "tallas": [
-      "S",
-      "M",
-      "L",
-      "XL"
-    ]
-  },
-  {
-    "id": "P024",
-    "cat": "ropa",
-    "sub": "varios",
-    "grupo": "Conjuntos",
-    "para": "Mujer",
-    "nombre": "Conjunto M2",
-    "descripcion": "Abrigo tejido + Jean + Blusa estándar",
-    "precio": 29.0,
-    "precio_antes": 34.8,
-    "oferta": true,
-    "promo_hasta": null,
-    "estado": "nuevo",
-    "nuevo": false,
-    "agotado": false,
-    "visible": true,
-    "imagenes": [
-      "img/productos/conjunto-m2.webp",
-      "img/productos/conjunto-m2-espalda.webp"
-    ],
-    "tallas": [
-      "S",
-      "M",
-      "L",
-      "XL"
-    ]
-  },
-  {
-    "id": "P025",
-    "cat": "ropa",
-    "sub": "varios",
-    "grupo": "Conjuntos",
-    "para": "Mujer",
-    "nombre": "Conjunto M3",
-    "descripcion": "Chompa roja o negra + Jean y opcional + Deportivos $15",
-    "precio": 17.0,
-    "precio_antes": 20.4,
-    "oferta": true,
-    "promo_hasta": null,
-    "estado": "nuevo",
-    "nuevo": false,
-    "agotado": false,
-    "visible": true,
-    "imagenes": [
-      "img/productos/conjunto-m3.webp",
-      "img/productos/conjunto-m3-espalda.webp"
-    ],
-    "tallas": [
-      "S",
-      "M",
-      "L",
-      "XL"
-    ]
-  },
-  {
-    "id": "R026",
-    "cat": "ropa",
-    "sub": "mujer",
-    "nombre": "Buzo tejidos",
-    "descripcion": "Buzos tejidos; Color gris, negro y rojo",
-    "precio": 6.0,
-    "precio_antes": null,
-    "oferta": false,
-    "promo_hasta": null,
-    "estado": "nuevo",
-    "nuevo": false,
-    "agotado": false,
-    "visible": true,
-    "imagenes": [
-      "img/productos/buzo-tejidos.webp",
-      "img/productos/buzo-tejidos-espalda.webp"
-    ],
-    "tallas": [
-      "S",
-      "M",
-      "L",
-      "XL"
-    ]
-  },
-  {
-    "id": "P027",
-    "cat": "ropa",
-    "sub": "varios",
-    "grupo": "Conjuntos",
-    "para": "Mujer",
-    "nombre": "Conjunto M4",
-    "descripcion": "Buzo tejido + Jean y opcional + Deportivos $15",
-    "precio": 16.0,
-    "precio_antes": 19.2,
-    "oferta": true,
-    "promo_hasta": null,
-    "estado": "nuevo",
-    "nuevo": false,
-    "agotado": false,
-    "visible": true,
-    "imagenes": [
-      "img/productos/conjunto-m4.webp",
-      "img/productos/conjunto-m4-espalda.webp"
-    ],
-    "tallas": [
-      "S",
-      "M",
-      "L",
-      "XL"
-    ]
-  },
-  {
-    "id": "R028",
-    "cat": "ropa",
-    "sub": "mujer",
-    "nombre": "Jean",
-    "descripcion": "Jean de mujer; Color azul, negro y gabardina",
-    "precio": 14.0,
-    "precio_antes": null,
-    "oferta": false,
-    "promo_hasta": null,
-    "estado": "nuevo",
-    "nuevo": false,
-    "agotado": false,
-    "visible": true,
-    "imagenes": [
-      "img/productos/jean.webp",
-      "img/productos/jean-espalda.webp"
-    ],
-    "tallas": [
-      "S",
-      "M",
-      "L",
-      "XL"
-    ]
-  },
-  {
-    "id": "P029",
-    "cat": "ropa",
-    "sub": "varios",
-    "grupo": "Conjuntos",
-    "para": "Mujer",
-    "nombre": "Conjunto M5",
-    "descripcion": "Chompa tejida + Pantalón",
-    "precio": 17.0,
-    "precio_antes": 20.4,
-    "oferta": true,
-    "promo_hasta": null,
-    "estado": "nuevo",
-    "nuevo": false,
-    "agotado": false,
-    "visible": true,
-    "imagenes": [
-      "img/productos/conjunto-m5.webp",
-      "img/productos/conjunto-m5-espalda.webp"
-    ],
-    "tallas": [
-      "S",
-      "M",
-      "L",
-      "XL"
-    ]
-  },
-  {
-    "id": "R030",
-    "cat": "ropa",
-    "sub": "mujer",
-    "nombre": "Buzo flor",
-    "descripcion": "Buzo tejido color negro y beige",
-    "precio": 14.0,
-    "precio_antes": null,
-    "oferta": false,
-    "promo_hasta": null,
-    "estado": "nuevo",
-    "nuevo": false,
-    "agotado": false,
-    "visible": true,
-    "imagenes": [
-      "img/productos/buzo-flor.webp",
-      "img/productos/buzo-flor-espalda.webp"
-    ],
-    "tallas": [
-      "S",
-      "M",
-      "L"
-    ]
-  },
-  {
-    "id": "P031",
-    "cat": "ropa",
-    "sub": "varios",
-    "grupo": "Conjuntos",
-    "para": "Mujer",
-    "nombre": "Conjunto M6",
-    "descripcion": "Camisa + Blusa varios diseños + Pantalón",
-    "precio": 14.0,
-    "precio_antes": 16.8,
-    "oferta": true,
-    "promo_hasta": null,
-    "estado": "nuevo",
-    "nuevo": false,
-    "agotado": false,
-    "visible": true,
-    "imagenes": [
-      "img/productos/conjunto-m6.webp",
-      "img/productos/conjunto-m6-espalda.webp"
-    ],
-    "tallas": [
-      "S",
-      "M",
-      "L",
-      "XL"
-    ]
-  },
-  {
-    "id": "P032",
-    "cat": "ropa",
-    "sub": "varios",
-    "grupo": "Conjuntos",
-    "para": "Mujer",
-    "nombre": "Conjunto M7",
-    "descripcion": "Buzo tejido + Pantalón y opcional + Deportivos $15",
-    "precio": 17.0,
-    "precio_antes": 20.4,
-    "oferta": true,
-    "promo_hasta": null,
-    "estado": "nuevo",
-    "nuevo": false,
-    "agotado": false,
-    "visible": true,
-    "imagenes": [
-      "img/productos/conjunto-m7.webp",
-      "img/productos/conjunto-m7-espalda.webp"
-    ],
-    "tallas": [
-      "S",
-      "M",
-      "L",
-      "XL"
-    ]
-  },
-  {
-    "id": "C033",
-    "cat": "ropa",
-    "sub": "varios",
-    "grupo": "Calzado",
-    "para": "Mujer",
-    "nombre": "Deportivos",
-    "descripcion": "Color: negro y blanco",
-    "precio": 18.0,
-    "precio_antes": null,
-    "oferta": false,
-    "promo_hasta": null,
-    "estado": "nuevo",
-    "nuevo": false,
-    "agotado": false,
-    "visible": true,
-    "imagenes": [
-      "img/productos/deportivos.webp",
-      "img/productos/deportivos-espalda.webp"
-    ],
-    "tallas": [
-      "37",
-      "38",
-      "39"
-    ]
-  },
-  {
-    "id": "P034",
-    "cat": "ropa",
-    "sub": "varios",
-    "grupo": "Conjuntos",
-    "para": "Mujer",
-    "nombre": "Conjunto M8",
-    "descripcion": "Pantalón + Blusa distintos modelos",
-    "precio": 9.0,
-    "precio_antes": 10.8,
-    "oferta": true,
-    "promo_hasta": null,
-    "estado": "nuevo",
-    "nuevo": false,
-    "agotado": false,
-    "visible": true,
-    "imagenes": [
-      "img/productos/conjunto-m8.webp",
-      "img/productos/conjunto-m8-espalda.webp"
-    ],
-    "tallas": [
-      "S",
-      "M",
-      "L",
-      "XL"
-    ]
-  },
-  {
-    "id": "P035",
-    "cat": "ropa",
-    "sub": "varios",
-    "grupo": "Conjuntos",
-    "para": "Mujer",
-    "nombre": "Conjunto M9",
-    "descripcion": "Pantalón + Tops distintos modelos",
-    "precio": 9.0,
-    "precio_antes": 10.8,
-    "oferta": true,
-    "promo_hasta": null,
-    "estado": "nuevo",
-    "nuevo": false,
-    "agotado": false,
-    "visible": true,
-    "imagenes": [
-      "img/productos/conjunto-m9.webp",
-      "img/productos/conjunto-m9-espalda.webp"
-    ],
-    "tallas": [
-      "S",
-      "M",
-      "L",
-      "XL"
-    ]
-  },
-  {
-    "id": "P036",
-    "cat": "ropa",
-    "sub": "varios",
-    "grupo": "Conjuntos",
-    "para": "Mujer",
-    "nombre": "Conjunto M10",
-    "descripcion": "Pantalón + Tops distintos modelos",
-    "precio": 9.0,
-    "precio_antes": 10.8,
-    "oferta": true,
-    "promo_hasta": null,
-    "estado": "nuevo",
-    "nuevo": false,
-    "agotado": false,
-    "visible": true,
-    "imagenes": [
-      "img/productos/conjunto-m10.webp",
-      "img/productos/conjunto-m10-espalda.webp"
-    ],
-    "tallas": [
-      "S",
-      "M",
-      "L",
-      "XL"
-    ]
-  },
-  {
-    "id": "R037",
-    "cat": "ropa",
-    "sub": "hombre",
-    "nombre": "Chompa Porsche",
-    "descripcion": "Chompas urbanas distintos modelos",
-    "precio": 10.0,
-    "precio_antes": null,
-    "oferta": false,
-    "promo_hasta": null,
-    "estado": "nuevo",
-    "nuevo": false,
-    "agotado": false,
-    "visible": true,
-    "imagenes": [
-      "img/productos/chompa-porsche.webp",
-      "img/productos/chompa-porsche-espalda.webp"
-    ],
-    "tallas": [
-      "M",
-      "L"
-    ]
-  },
-  {
-    "id": "R038",
-    "cat": "ropa",
-    "sub": "hombre",
-    "nombre": "Chompa Chicago",
-    "descripcion": "Chompas urbanas distintos modelos",
-    "precio": 10.0,
-    "precio_antes": null,
-    "oferta": false,
-    "promo_hasta": null,
-    "estado": "nuevo",
-    "nuevo": false,
-    "agotado": false,
-    "visible": true,
-    "imagenes": [
-      "img/productos/chompa-chicago.webp",
-      "img/productos/chompa-chicago-espalda.webp"
-    ],
-    "tallas": [
-      "M",
-      "L"
-    ]
-  },
-  {
-    "id": "R039",
-    "cat": "ropa",
-    "sub": "hombre",
-    "nombre": "Chompa Bal",
-    "descripcion": "Chompas urbanas distintos modelos",
-    "precio": 10.0,
-    "precio_antes": null,
-    "oferta": false,
-    "promo_hasta": null,
-    "estado": "nuevo",
-    "nuevo": false,
-    "agotado": false,
-    "visible": true,
-    "imagenes": [
-      "img/productos/chompa-bal.webp",
-      "img/productos/chompa-bal-espalda.webp"
-    ],
-    "tallas": [
-      "M",
-      "L"
-    ]
-  },
-  {
-    "id": "P040",
-    "cat": "ropa",
-    "sub": "varios",
-    "grupo": "Conjuntos",
-    "para": "Mujer",
-    "nombre": "Conjunto M11",
-    "descripcion": "Pantalón estándar + buzo",
-    "precio": 9.0,
-    "precio_antes": 10.8,
-    "oferta": true,
-    "promo_hasta": null,
-    "estado": "nuevo",
-    "nuevo": false,
-    "agotado": false,
-    "visible": true,
-    "imagenes": [
-      "img/productos/conjunto-m11.webp",
-      "img/productos/conjunto-m11-espalda.webp"
-    ],
-    "tallas": [
-      "S",
-      "M",
-      "L",
-      "XL"
-    ]
-  },
-  {
-    "id": "C042",
-    "cat": "ropa",
-    "sub": "varios",
-    "grupo": "Calzado",
-    "para": "Mujer",
-    "nombre": "Casual urbano",
-    "descripcion": "Varios diseños y colores",
-    "precio": 18.0,
-    "precio_antes": null,
-    "oferta": false,
-    "promo_hasta": null,
-    "estado": "nuevo",
-    "nuevo": false,
-    "agotado": false,
-    "visible": true,
-    "imagenes": [
-      "img/productos/casual-urbano.webp",
-      "img/productos/casual-urbano-espalda.webp"
-    ],
-    "tallas": [
-      "33",
-      "34",
-      "35",
-      "36",
-      "37",
-      "38"
-    ]
-  },
-  {
-    "id": "C043",
-    "cat": "ropa",
-    "sub": "varios",
-    "grupo": "Calzado",
-    "para": "Mujer",
-    "nombre": "Deportivo Casual",
-    "descripcion": "Varios diseños y colores",
-    "precio": 18.0,
-    "precio_antes": null,
-    "oferta": false,
-    "promo_hasta": null,
-    "estado": "nuevo",
-    "nuevo": false,
-    "agotado": false,
-    "visible": true,
-    "imagenes": [
-      "img/productos/deportivo-casual.webp",
-      "img/productos/deportivo-casual-espalda.webp"
-    ],
-    "tallas": [
-      "33",
-      "34",
-      "35",
-      "36",
-      "37",
-      "38"
-    ]
-  },
-  {
-    "id": "C044",
-    "cat": "ropa",
-    "sub": "varios",
-    "grupo": "Calzado",
-    "para": "Hombre",
-    "nombre": "Sneaker",
-    "descripcion": "Varios diseños y colores",
-    "precio": 18.0,
-    "precio_antes": null,
-    "oferta": false,
-    "promo_hasta": null,
-    "estado": "nuevo",
-    "nuevo": false,
-    "agotado": false,
-    "visible": true,
-    "imagenes": [
-      "img/productos/sneaker.webp",
-      "img/productos/sneaker-espalda.webp"
-    ],
-    "tallas": [
-      "33",
-      "34",
-      "35",
-      "36",
-      "37",
-      "38"
-    ]
-  },
-  {
-    "id": "C045",
-    "cat": "ropa",
-    "sub": "varios",
-    "grupo": "Calzado",
-    "para": "Mujer",
-    "nombre": "Outdoor Urbano",
-    "descripcion": "Varios diseños y colores",
-    "precio": 18.0,
-    "precio_antes": null,
-    "oferta": false,
-    "promo_hasta": null,
-    "estado": "nuevo",
-    "nuevo": false,
-    "agotado": false,
-    "visible": true,
-    "imagenes": [
-      "img/productos/outdoor-urbano.webp",
-      "img/productos/outdoor-urbano-espalda.webp"
-    ],
-    "tallas": [
-      "33",
-      "34",
-      "35",
-      "36",
-      "37",
-      "38"
-    ]
-  },
-  {
-    "id": "C046",
-    "cat": "ropa",
-    "sub": "varios",
-    "grupo": "Calzado",
-    "para": "Hombre",
-    "nombre": "Urbano Tommy",
-    "descripcion": "Varios diseños y colores",
-    "precio": 18.0,
-    "precio_antes": null,
-    "oferta": false,
-    "promo_hasta": null,
-    "estado": "nuevo",
-    "nuevo": false,
-    "agotado": false,
-    "visible": true,
-    "imagenes": [
-      "img/productos/urbano-tommy.webp",
-      "img/productos/urbano-tommy-espalda.webp"
-    ],
-    "tallas": [
-      "33",
-      "34",
-      "35",
-      "36",
-      "37",
-      "38"
     ]
   },
   {
@@ -1203,8 +416,8 @@
   },
   {
     "id": "P050",
-    "cat": "digital",
-    "sub": "programas",
+    "cat": "excel",
+    "sub": "plantillas",
     "nombre": "Plantillas Contabilidad",
     "descripcion": "Plantillas Excel para control financiero",
     "precio": 5.0,
@@ -1222,8 +435,8 @@
   },
   {
     "id": "P051",
-    "cat": "digital",
-    "sub": "programas",
+    "cat": "excel",
+    "sub": "plantillas",
     "nombre": "Plantillas Streaming",
     "descripcion": "Plantillas Excel para control de cuentas streaming",
     "precio": 5.0,
@@ -1260,9 +473,7 @@
   },
   {
     "id": "V053",
-    "cat": "ropa",
-    "sub": "varios",
-    "grupo": "Otros",
+    "cat": "varios",
     "nombre": "Cori Perfume",
     "descripcion": "Perfumes Yanbal",
     "precio": 24.0,
@@ -1280,9 +491,7 @@
   },
   {
     "id": "V054",
-    "cat": "ropa",
-    "sub": "varios",
-    "grupo": "Otros",
+    "cat": "varios",
     "nombre": "Dulce Vanidad perfume",
     "descripcion": "Perfumes Yanbal",
     "precio": 24.0,
@@ -1296,66 +505,6 @@
     "imagenes": [
       "img/productos/dulce-vanidad-perfume.webp",
       "img/productos/dulce-vanidad-perfume-espalda.webp"
-    ]
-  },
-  {
-    "id": "C055",
-    "cat": "ropa",
-    "sub": "varios",
-    "grupo": "Calzado",
-    "para": "Mujer",
-    "nombre": "Deportivos mujer",
-    "descripcion": "Varios diseños disponibles",
-    "precio": 15.0,
-    "precio_antes": 18.0,
-    "oferta": true,
-    "promo_hasta": null,
-    "estado": "nuevo",
-    "nuevo": false,
-    "agotado": false,
-    "visible": true,
-    "imagenes": [
-      "img/productos/deportivos-mujer.webp",
-      "img/productos/deportivos-mujer-espalda.webp"
-    ],
-    "tallas": [
-      "34",
-      "35",
-      "36",
-      "37",
-      "38",
-      "39",
-      "40"
-    ]
-  },
-  {
-    "id": "C056",
-    "cat": "ropa",
-    "sub": "varios",
-    "grupo": "Calzado",
-    "para": "Mujer",
-    "nombre": "Deportivos Puma (varios diseños)",
-    "descripcion": "Varios diseños disponibles",
-    "precio": 15.0,
-    "precio_antes": 18.0,
-    "oferta": true,
-    "promo_hasta": null,
-    "estado": "nuevo",
-    "nuevo": false,
-    "agotado": false,
-    "visible": true,
-    "imagenes": [
-      "img/productos/deportivos-pum.webp",
-      "img/productos/deportivos-pum-espalda.webp"
-    ],
-    "tallas": [
-      "34",
-      "35",
-      "36",
-      "37",
-      "38",
-      "39",
-      "40"
     ]
   },
   {
@@ -1398,8 +547,8 @@
   },
   {
     "id": "P059",
-    "cat": "digital",
-    "sub": "video",
+    "cat": "excel",
+    "sub": "cursos",
     "nombre": "Cursos",
     "descripcion": "Diversidad de cursos, pregunta ya y empieza",
     "precio": 4.0,
@@ -1759,8 +908,8 @@
   },
   {
     "id": "P080",
-    "cat": "digital",
-    "sub": "video",
+    "cat": "excel",
+    "sub": "cursos",
     "nombre": "Curso de inglés",
     "descripcion": "Domina el idioma paso a paso con lecciones prácticas. Incluyen audiolibros.",
     "precio": 5.0,
@@ -1778,8 +927,8 @@
   },
   {
     "id": "P081",
-    "cat": "digital",
-    "sub": "video",
+    "cat": "excel",
+    "sub": "cursos",
     "nombre": "Curso de seducción",
     "descripcion": "Estrategias prácticas para aumentar tu confianza y mejorar tus habilidades sociales.",
     "precio": 4.0,
@@ -1797,8 +946,8 @@
   },
   {
     "id": "P082",
-    "cat": "digital",
-    "sub": "video",
+    "cat": "excel",
+    "sub": "cursos",
     "nombre": "Curso de trading El Sensei",
     "descripcion": "Aprende estrategias rentables para operar en mercados financieros como un profesional.",
     "precio": 5.0,
@@ -1812,274 +961,6 @@
     "imagenes": [
       "img/productos/curso-de-trading-el-sensei.webp",
       "img/productos/curso-de-trading-el-sensei-espalda.webp"
-    ]
-  },
-  {
-    "id": "REC-CLARO",
-    "cat": "recargas",
-    "sub": "celulares",
-    "nombre": "Recarga Claro",
-    "descripcion": "Recarga de saldo Claro. Se acredita al número que indiques; confirmamos por WhatsApp.",
-    "precio": 1.0,
-    "precio_antes": null,
-    "oferta": false,
-    "promo_hasta": null,
-    "estado": "nuevo",
-    "nuevo": false,
-    "agotado": false,
-    "visible": true,
-    "imagenes": [],
-    "color": "#E1251B",
-    "operador": "Claro",
-    "opciones": [
-      {
-        "nombre": "$1",
-        "precio": 1.0
-      },
-      {
-        "nombre": "$2",
-        "precio": 2.0
-      },
-      {
-        "nombre": "$3",
-        "precio": 3.0
-      },
-      {
-        "nombre": "$5",
-        "precio": 5.0
-      },
-      {
-        "nombre": "$10",
-        "precio": 10.0
-      },
-      {
-        "nombre": "$20",
-        "precio": 20.0
-      }
-    ],
-    "campos": [
-      {
-        "id": "telefono",
-        "etiqueta": "Número a recargar",
-        "tipo": "tel",
-        "patron": "^09[0-9]{8}$",
-        "ayuda": "Ejemplo: 0991234567",
-        "requerido": true
-      }
-    ]
-  },
-  {
-    "id": "REC-MOVISTAR",
-    "cat": "recargas",
-    "sub": "celulares",
-    "nombre": "Recarga Movistar",
-    "descripcion": "Recarga de saldo Movistar. Se acredita al número que indiques; confirmamos por WhatsApp.",
-    "precio": 1.0,
-    "precio_antes": null,
-    "oferta": false,
-    "promo_hasta": null,
-    "estado": "nuevo",
-    "nuevo": false,
-    "agotado": false,
-    "visible": true,
-    "imagenes": [],
-    "color": "#0B9DDB",
-    "operador": "Movistar",
-    "opciones": [
-      {
-        "nombre": "$1",
-        "precio": 1.0
-      },
-      {
-        "nombre": "$2",
-        "precio": 2.0
-      },
-      {
-        "nombre": "$3",
-        "precio": 3.0
-      },
-      {
-        "nombre": "$5",
-        "precio": 5.0
-      },
-      {
-        "nombre": "$10",
-        "precio": 10.0
-      },
-      {
-        "nombre": "$20",
-        "precio": 20.0
-      }
-    ],
-    "campos": [
-      {
-        "id": "telefono",
-        "etiqueta": "Número a recargar",
-        "tipo": "tel",
-        "patron": "^09[0-9]{8}$",
-        "ayuda": "Ejemplo: 0991234567",
-        "requerido": true
-      }
-    ]
-  },
-  {
-    "id": "REC-TIGO",
-    "cat": "recargas",
-    "sub": "celulares",
-    "nombre": "Recarga Tigo",
-    "descripcion": "Recarga de saldo Tigo. Se acredita al número que indiques; confirmamos por WhatsApp.",
-    "precio": 1.0,
-    "precio_antes": null,
-    "oferta": false,
-    "promo_hasta": null,
-    "estado": "nuevo",
-    "nuevo": false,
-    "agotado": false,
-    "visible": true,
-    "imagenes": [],
-    "color": "#00377D",
-    "operador": "Tigo",
-    "opciones": [
-      {
-        "nombre": "$1",
-        "precio": 1.0
-      },
-      {
-        "nombre": "$2",
-        "precio": 2.0
-      },
-      {
-        "nombre": "$3",
-        "precio": 3.0
-      },
-      {
-        "nombre": "$5",
-        "precio": 5.0
-      },
-      {
-        "nombre": "$10",
-        "precio": 10.0
-      },
-      {
-        "nombre": "$20",
-        "precio": 20.0
-      }
-    ],
-    "campos": [
-      {
-        "id": "telefono",
-        "etiqueta": "Número a recargar",
-        "tipo": "tel",
-        "patron": "^09[0-9]{8}$",
-        "ayuda": "Ejemplo: 0991234567",
-        "requerido": true
-      }
-    ]
-  },
-  {
-    "id": "REC-CNT",
-    "cat": "recargas",
-    "sub": "celulares",
-    "nombre": "Recarga CNT",
-    "descripcion": "Recarga de saldo CNT. Se acredita al número que indiques; confirmamos por WhatsApp.",
-    "precio": 1.0,
-    "precio_antes": null,
-    "oferta": false,
-    "promo_hasta": null,
-    "estado": "nuevo",
-    "nuevo": false,
-    "agotado": false,
-    "visible": true,
-    "imagenes": [],
-    "color": "#0A7C3E",
-    "operador": "CNT",
-    "opciones": [
-      {
-        "nombre": "$1",
-        "precio": 1.0
-      },
-      {
-        "nombre": "$2",
-        "precio": 2.0
-      },
-      {
-        "nombre": "$3",
-        "precio": 3.0
-      },
-      {
-        "nombre": "$5",
-        "precio": 5.0
-      },
-      {
-        "nombre": "$10",
-        "precio": 10.0
-      },
-      {
-        "nombre": "$20",
-        "precio": 20.0
-      }
-    ],
-    "campos": [
-      {
-        "id": "telefono",
-        "etiqueta": "Número a recargar",
-        "tipo": "tel",
-        "patron": "^09[0-9]{8}$",
-        "ayuda": "Ejemplo: 0991234567",
-        "requerido": true
-      }
-    ]
-  },
-  {
-    "id": "REC-ECUABET",
-    "cat": "recargas",
-    "sub": "ecuabet",
-    "nombre": "Recarga Ecuabet",
-    "descripcion": "Recarga de saldo en tu cuenta Ecuabet. Solo mayores de 18 años. Juega con responsabilidad.",
-    "precio": 1.0,
-    "precio_antes": null,
-    "oferta": false,
-    "promo_hasta": null,
-    "estado": "nuevo",
-    "nuevo": false,
-    "agotado": false,
-    "visible": true,
-    "imagenes": [],
-    "color": "#0F2547",
-    "edad": 18,
-    "opciones": [
-      {
-        "nombre": "$1",
-        "precio": 1.0
-      },
-      {
-        "nombre": "$2",
-        "precio": 2.0
-      },
-      {
-        "nombre": "$5",
-        "precio": 5.0
-      },
-      {
-        "nombre": "$10",
-        "precio": 10.0
-      },
-      {
-        "nombre": "$20",
-        "precio": 20.0
-      },
-      {
-        "nombre": "$50",
-        "precio": 50.0
-      }
-    ],
-    "campos": [
-      {
-        "id": "usuario",
-        "etiqueta": "Usuario o correo de tu cuenta",
-        "tipo": "text",
-        "requerido": true
-      }
     ]
   }
 ]

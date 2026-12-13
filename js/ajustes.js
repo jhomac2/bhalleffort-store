@@ -23,7 +23,11 @@ export function aplicarAjustes(data) {
       if (!(k in src)) continue;
       const v = src[k];
       const actual = CONFIG[sec][k];
-      if (Array.isArray(actual) ? Array.isArray(v) : typeof v === typeof actual) CONFIG[sec][k] = v;
+      if (!(Array.isArray(actual) ? Array.isArray(v) : typeof v === typeof actual)) continue;
+      // Un enlace de "sorteos anteriores" solo vale si empieza con https:// (evita enlaces peligrosos)
+      CONFIG[sec][k] = k === 'historial'
+        ? v.filter((h) => h && typeof h === 'object').map((h) => ({ ...h, enlace: typeof h.enlace === 'string' && enlaceValido(h.enlace.trim()) ? h.enlace.trim() : '' }))
+        : v;
     }
   }
   const redes = data.secciones;

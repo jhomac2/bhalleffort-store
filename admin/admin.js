@@ -133,7 +133,7 @@ function pantallaLogin(error = '') {
       <div class="a-field"><label for="tk">Tu token de GitHub</label>
         <input class="input" id="tk" name="tk" type="password" placeholder="github_pat_…" autocomplete="off" autocapitalize="off" spellcheck="false" required>
         <small>Se guarda solo en este dispositivo y solo se envía a GitHub. Nadie más lo ve.</small></div>
-      <label class="a-check"><input type="checkbox" name="rec" checked> Recordarme en este dispositivo</label>
+      <label class="a-check"><input type="checkbox" name="rec"> Recordarme en este dispositivo (solo si el equipo es tuyo)</label>
       <div class="a-err" id="e-login" role="alert">${error}</div>
       <button class="btn btn-primary btn-lg" type="submit">Entrar</button>
     </form>
@@ -381,7 +381,7 @@ function idUnico(nombre) {
 function nuevoBorrador(p) {
   const orig = p || null;
   const c = JSON.parse(JSON.stringify(p || {
-    cat: 'ropa', sub: 'hombre', nombre: '', descripcion: '', precio: 0, precio_antes: null, oferta: false, promo_hasta: null,
+    cat: 'importados', sub: 'tecnologia', nombre: '', descripcion: '', precio: 0, precio_antes: null, oferta: false, promo_hasta: null,
     estado: 'nuevo', nuevo: false, agotado: false, visible: true, imagenes: [], tallas: [],
   }));
   c.imagenes ||= []; c.tallas ||= []; c.opciones ||= []; c.campos ||= [];
